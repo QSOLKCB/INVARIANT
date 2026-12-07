@@ -10,6 +10,7 @@ import time
 from pathlib import Path
 
 from scripts.check_convergence import git
+from scripts.capture_process import capture_run
 
 OPT_TREE='c9816e14b8cdc76d125cfda7a97fe4c0de22e5bf'
 
@@ -45,8 +46,7 @@ def main():
         row=dict(name=name,command=cmd,cwd=str(cwd));result['gates'].append(row)
         start=time.perf_counter_ns()
         try:
-            r=subprocess.run(cmd,cwd=cwd,capture_output=True,text=True,timeout=timeout)
-            row.update(exit_code=r.returncode,stdout=r.stdout,stderr=r.stderr)
+            r=capture_run(cmd,row,cwd=cwd,timeout=timeout)
             if r.returncode or (marker and not re.search(marker,r.stdout+'\n'+r.stderr,re.M)):
                 raise ValueError('gate failed: '+name)
             print('PASS: '+name,flush=True)
@@ -62,7 +62,7 @@ def main():
         run('lean-version',['lean','--version'],root,r'Lean \(version 4\.33\.1,')
         run('codex-integrity',[py,'-m','scripts.check_codex'],root,r'^CODEX_INTEGRITY_OK records=5 .*hunter_replays=2$')
         run('native-bun',['bun','test','./bun-tests/codex.test.mjs'],root,r'6 pass',timeout=180)
-        run('python-oracle',[py,'-m','unittest','discover','-s','tests','-v'],root,r'^Ran 39 tests in ')
+        run('python-oracle',[py,'-m','unittest','discover','-s','tests','-v'],root,r'^Ran 44 tests in ')
         run('cross-runtime',[py,'-m','scripts.compare_runtimes','--repeat',str(a.repeat)],root,timeout=1800)
         run('lean',['lean','proofs/Invariant.lean'],root,r'INVARIANT_FORMAL_AUDIT_COMPLETE theorems=28')
         run('opt-catalog',[py,'scripts/check_catalog.py'],opt,r'CATALOG_INTEGRITY_OK records=33 frozen_v1=5')

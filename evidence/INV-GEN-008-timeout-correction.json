@@ -1,0 +1,26 @@
+{
+  "schema": "invariant.local-evidence.v1",
+  "scope": "focused timeout evidence regression on exact candidate files; dependency check_convergence import stubbed, snapshot mocked; one real Python subprocess timeout and injected failures",
+  "parent_commit": "4f6f7aab23487d59cccd8136a4909c92bbdf59c6",
+  "command": "uv run --no-project python -m unittest discover -s tests -p test_codex_timeout.py -v",
+  "python": "3.13.5",
+  "tests": 5,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 5.03,
+  "source_git_blobs": {
+    "scripts/capture_process.py": "2d87f7df356a2212f43b72d29ae489004f783730",
+    "scripts/qualify_codex.py": "019468ede29b2112ef337d56275945257ca7887f",
+    "scripts/compare_runtimes.py": "d614a70da865bfe386f0d9f068ce3f7ba6aa4db1",
+    "tests/test_codex_timeout.py": "d084a9d7d323c9070a9f2621cec85f418501b071"
+  },
+  "prior_attempt": {
+    "tests": 5,
+    "failures": 1,
+    "reason": "one-second real subprocess timeout expired before child emitted output in this runtime; five-second timeout allows startup while retaining deliberate timeout"
+  },
+  "full_suite": "not run",
+  "bun": "not run",
+  "lean": "not run",
+  "release_gate": "not run"
+}

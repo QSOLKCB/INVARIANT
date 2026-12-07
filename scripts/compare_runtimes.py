@@ -7,6 +7,8 @@ import sys
 import time
 from pathlib import Path
 
+from scripts.capture_process import capture_run
+
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
@@ -17,18 +19,25 @@ def main():
               'bun':['bun','bun/workload.mjs']}
     expected={'INV-001':115,'INV-002':1703,'INV-003':13,'INV-004-float':15934,
               'INV-004-int':792,'INV-005':8404}
-    report={'schema':'invariant.codex.parity.v1','samples':[],'versions':{},'status':'failed'}
+    report={'schema':'invariant.codex.parity.v1','samples':[],'versions':{},
+            'version_probes':[],'status':'failed'}
     reference=None
     try:
         for name,cmd in commands.items():
-            report['versions'][name]=subprocess.check_output([cmd[0],'--version'],text=True,timeout=30).strip()
+            probe={'runtime':name};report['version_probes'].append(probe)
+            start=time.perf_counter_ns()
+            try:
+                r=capture_run([cmd[0],'--version'],probe,cwd=root,timeout=30)
+                r.check_returncode()
+                report['versions'][name]=r.stdout.strip()
+            finally:
+                probe['elapsed_ns']=time.perf_counter_ns()-start
         for i in range(args.repeat):
             for name in (('python','bun') if i%2==0 else ('bun','python')):
                 row={'trial':i,'runtime':name};report['samples'].append(row)
                 start=time.perf_counter_ns()
                 try:
-                    r=subprocess.run(commands[name],cwd=root,capture_output=True,text=True,timeout=120)
-                    row.update(exit_code=r.returncode,stdout=r.stdout,stderr=r.stderr)
+                    r=capture_run(commands[name],row,cwd=root,timeout=120)
                     if r.returncode:raise ValueError('workload failed: '+name)
                     result=json.loads(r.stdout)
                     if {k:v['cases'] for k,v in result.items()}!=expected:
