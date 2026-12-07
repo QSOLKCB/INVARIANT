@@ -89,6 +89,28 @@
         "performance": "local_paired_observations_inconclusive",
         "novelty": "not_established_prior_symmetry_literature"
       }
+    },
+    {
+      "id": "INV-005",
+      "name": "Monotonic Prefix Partition Refinement",
+      "classification": "equivalence_partition_refinement",
+      "status": "reference_tested",
+      "record": "invariants/INV-005.md",
+      "source": {
+        "repository": "jbruchon/jdupes",
+        "commit": "248e27277cc3b8ccd9f0ac3602bbaa6cb6144e60",
+        "tree": "52010e3a0c973d8d59906fd21d074d7fbad72de9",
+        "path": "match.c",
+        "blob": "39d23016c089a01977199df143b28f8991bfb6e6"
+      },
+      "evidence": {
+        "derivation": "exact_prefix_partition_induction",
+        "reference": "pass",
+        "donor": "source_inspected_not_executed",
+        "production": "not_run",
+        "performance": "logical_byte_counts_only",
+        "novelty": "not_established_prior_partition_refinement"
+      }
     }
   ]
 }
