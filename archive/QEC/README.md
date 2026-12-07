@@ -15,3 +15,5 @@ The same registry lists QSOL-PHI-INV-004, QSOL-E8-INV-005, QSOL-OURO-INV-006 and
 [System invariants](https://github.com/QSOLKCB/QEC/blob/27bbc798c4e38138ca5b0fff70b15c3271a1917d/docs/architecture/INVARIANTS.md) (blob 3d5250869faa3ab2218b1cac830c82716385e274) contain design obligations for determinism, boundedness, layering, monotonic safety, reproducibility and compositional safety. They require independent qualification rather than automatic admission.
 
 Source releases report 3,779 passed / 8 skipped for v68.4.1, a reduction of sign evaluations from 81 to 20 for v68.5.0, and 114 passing tests for v68.6.2. These are donor-reported results, not newly reproduced measurements.
+
+Generation I, phase 002 records the [pinned v68.6.2 cache-key audit](cache-key-audit.md). Its unrestricted donor claim is blocked; the conditional theorem and narrower independent reference remain valid. The identifier conflict was also confirmed in the actual v68.5.0 tag registry.

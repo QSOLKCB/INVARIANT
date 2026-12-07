@@ -24,7 +24,7 @@
     {
       "id": "INV-002",
       "name": "Trace-Indexed Sign/CRC Reuse",
-      "status": "historical_pending",
+      "status": "reference_tested",
       "source": {
         "repository": "QSOLKCB/QEC",
         "tag": "v68.5.0",
@@ -33,12 +33,22 @@
           "QSOL-BP-INV-002",
           "QSOL-BP-INV-001"
         ]
+      },
+      "classification": "trace_indexed_reuse",
+      "record": "invariants/INV-002.md",
+      "evidence": {
+        "derivation": "pure_transform_and_index_alignment",
+        "reference": "pass",
+        "donor": "historically_reported",
+        "production": "not_run",
+        "performance": "not_measured",
+        "novelty": "not_assessed"
       }
     },
     {
       "id": "INV-003",
       "name": "Cross-Call Deterministic Reuse",
-      "status": "historical_pending",
+      "status": "reference_tested",
       "source": {
         "repository": "QSOLKCB/QEC",
         "tag": "v68.6.2",
@@ -46,6 +56,16 @@
         "historical_ids": [
           "QSOL-BP-INV-003"
         ]
+      },
+      "classification": "semantic_identity_reuse",
+      "record": "invariants/INV-003.md",
+      "evidence": {
+        "derivation": "conditional_key_sufficiency",
+        "reference": "pass",
+        "donor": "historical_key_claim_blocked_source_and_model",
+        "production": "not_run",
+        "performance": "not_measured",
+        "novelty": "not_assessed"
       }
     },
     {
