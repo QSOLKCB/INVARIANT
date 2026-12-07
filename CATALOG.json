@@ -13,7 +13,13 @@
         "donor": "historically_reported",
         "production": "not_run",
         "performance": "not_measured",
-        "novelty": "not_assessed"
+        "novelty": "not_assessed",
+        "formal": {
+          "source": "proofs/Invariant.lean",
+          "scope": "exact_int_identity_and_iterate_congruence",
+          "status": "authored_not_checked",
+          "toolchain": "leanprover/lean4:v4.33.1"
+        }
       },
       "source": {
         "repository": "QSOLKCB/QEC",
@@ -42,7 +48,13 @@
         "donor": "historically_reported",
         "production": "not_run",
         "performance": "not_measured",
-        "novelty": "not_assessed"
+        "novelty": "not_assessed",
+        "formal": {
+          "source": "proofs/Invariant.lean",
+          "scope": "indexed_transform_and_tail_alignment",
+          "status": "authored_not_checked",
+          "toolchain": "leanprover/lean4:v4.33.1"
+        }
       }
     },
     {
@@ -65,7 +77,13 @@
         "donor": "historical_key_claim_blocked_source_and_model",
         "production": "not_run",
         "performance": "not_measured",
-        "novelty": "not_assessed"
+        "novelty": "not_assessed",
+        "formal": {
+          "source": "proofs/Invariant.lean",
+          "scope": "conditional_cache_and_negative_flattening",
+          "status": "authored_not_checked",
+          "toolchain": "leanprover/lean4:v4.33.1"
+        }
       }
     },
     {
@@ -87,7 +105,13 @@
         "donor": "isolated_walk_function_selected_cases_numeric_parity_signed_zero_differences",
         "production": "not_run",
         "performance": "local_paired_observations_inconclusive",
-        "novelty": "not_established_prior_symmetry_literature"
+        "novelty": "not_established_prior_symmetry_literature",
+        "formal": {
+          "source": "proofs/Invariant.lean",
+          "scope": "integer_coin_reflection_and_iterate_reconstruction",
+          "status": "authored_not_checked",
+          "toolchain": "leanprover/lean4:v4.33.1"
+        }
       }
     },
     {
@@ -109,7 +133,13 @@
         "donor": "source_inspected_not_executed",
         "production": "not_run",
         "performance": "logical_byte_counts_only",
-        "novelty": "not_established_prior_partition_refinement"
+        "novelty": "not_established_prior_partition_refinement",
+        "formal": {
+          "source": "proofs/Invariant.lean",
+          "scope": "finite_byte_prefix_refinement",
+          "status": "authored_not_checked",
+          "toolchain": "leanprover/lean4:v4.33.1"
+        }
       }
     }
   ]

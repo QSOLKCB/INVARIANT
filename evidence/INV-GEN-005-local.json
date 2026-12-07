@@ -1,0 +1,34 @@
+{
+  "schema": "invariant.local-evidence.v1",
+  "scope": "unchanged Python reference suite on merged base; Lean candidate not executed",
+  "base_commit": "b6fe438924b6ccd576e08e4549d326c705443338",
+  "base_tree": "0d3a934e8f0c22b0c55ab63bc05daa7451877d35",
+  "python": "3.13.5",
+  "uv": "0.10.0",
+  "command": "uv run --no-project python -m unittest discover -s tests -v",
+  "result": "pass",
+  "tests": 24,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 0.558,
+  "source_git_blobs": {
+    "invariants/inv001.py": "30d614bcecaf48b7135f35a0a291aaa06b380a1b",
+    "invariants/inv002.py": "9c436554919380ddb2e9ea17a311433c15dd9bc6",
+    "invariants/inv003.py": "85887f5fb91ff0e3f10bc4a31b3535733cf4405d",
+    "invariants/inv004.py": "bae83efe67ac4094578c4e3f532ff899e1a8cb49",
+    "invariants/inv005.py": "c6ca170f0af23828f3353e57aa01b9b8ccf1916d",
+    "tests/test_inv001.py": "8a0e8590bbbcb811c8f80fddbdf5c772cec95b09",
+    "tests/test_origins.py": "d8d6fb293ef1b7a1a00b1b41ae6598c1f0fc0173",
+    "tests/test_mirror.py": "be54eb96f3597004e3bbf00c5b945040de3973f5",
+    "tests/test_outsider.py": "364abd9a98929440532c655cf7e9c8c9653760cc"
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.33.1",
+    "status": "not_run",
+    "reason": "lean/elan/lake absent; github.com DNS resolution failed",
+    "theorem_exports_authored": 28,
+    "axiom_audit": "not_run",
+    "expected_marker": "INVARIANT_FORMAL_AUDIT_COMPLETE theorems=28"
+  },
+  "production": "not run"
+}
