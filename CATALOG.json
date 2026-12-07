@@ -36,7 +36,8 @@
         "production": "not_admitted",
         "manifest": "transfer/CONVERGENCE.json",
         "target_commit": "c01ba77281306046d737136095f7a7671c3d7340",
-        "status": "review_candidate"
+        "status": "owner_reported_binding_verified",
+        "qualification_evidence": "evidence/INV-GEN-007-owner.json"
       }
     },
     {
@@ -78,7 +79,8 @@
         "production": "not_admitted",
         "manifest": "transfer/CONVERGENCE.json",
         "target_commit": "c01ba77281306046d737136095f7a7671c3d7340",
-        "status": "review_candidate"
+        "status": "owner_reported_binding_verified",
+        "qualification_evidence": "evidence/INV-GEN-007-owner.json"
       }
     },
     {
@@ -119,7 +121,8 @@
         "production": "not_admitted",
         "manifest": "transfer/CONVERGENCE.json",
         "target_commit": "c01ba77281306046d737136095f7a7671c3d7340",
-        "status": "review_candidate"
+        "status": "owner_reported_binding_verified",
+        "qualification_evidence": "evidence/INV-GEN-007-owner.json"
       }
     },
     {
@@ -159,7 +162,8 @@
         "production": "not_admitted",
         "manifest": "transfer/CONVERGENCE.json",
         "target_commit": "c01ba77281306046d737136095f7a7671c3d7340",
-        "status": "review_candidate"
+        "status": "owner_reported_binding_verified",
+        "qualification_evidence": "evidence/INV-GEN-007-owner.json"
       }
     },
     {
@@ -199,7 +203,8 @@
         "production": "not_admitted",
         "manifest": "transfer/CONVERGENCE.json",
         "target_commit": "c01ba77281306046d737136095f7a7671c3d7340",
-        "status": "review_candidate"
+        "status": "owner_reported_binding_verified",
+        "qualification_evidence": "evidence/INV-GEN-007-owner.json"
       }
     }
   ]

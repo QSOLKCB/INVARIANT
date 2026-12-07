@@ -1,0 +1,28 @@
+{
+  "schema": "invariant.owner-evidence.v1",
+  "scope": "owner-supplied terminal transcripts; no new authoring-runtime execution",
+  "invariant": {
+    "commit": "e63929358190045d91c7d9146395da292bfe810f",
+    "tree": "c88b01bdfcd088522ff34f8d08d44d479a8f1ad4",
+    "tests": 35,
+    "elapsed_seconds": 0.758,
+    "lean_theorems": 28,
+    "marker": "INVARIANT_FORMAL_AUDIT_COMPLETE theorems=28"
+  },
+  "opt": {
+    "commit": "130eb90c1889d89bab19df27b3afd68e5f06796c",
+    "tree": "c9816e14b8cdc76d125cfda7a97fe4c0de22e5bf",
+    "tests": 173,
+    "elapsed_seconds": 154.837,
+    "catalog_records": 33,
+    "frozen_v1": 5,
+    "marker": "CATALOG_INTEGRITY_OK records=33 frozen_v1=5"
+  },
+  "convergence": {
+    "marker": "CONVERGENCE_BINDINGS_VERIFIED source_files=14 target_files=9",
+    "source_files": 14,
+    "target_files": 9
+  },
+  "production": "not_admitted",
+  "exit_status": "not separately printed; test summaries OK and completion markers reported"
+}

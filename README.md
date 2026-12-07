@@ -18,6 +18,15 @@ INVARIANT preserves mathematical identities, computational equivalences, conserv
 
 [Machine-readable catalog](CATALOG.json) · [Historical QEC provenance](archive/QEC/README.md) · [Methodology](METHODOLOGY.md) · [Roadmap](ROADMAP.md) · [Agent instructions](AGENTS.md).
 
+## v1.0.0 candidate — THE INVARIANT CODEX
+
+Native Bun verification covers the fixed computational workload across all five invariants; the original Python suite remains the independent oracle and Lean remains the formal gate. See [release qualification](docs/CODEX.md). No performance promotion or release tag is implied.
+
+```sh
+bun test ./bun-tests/codex.test.mjs
+uv run --no-project python -m scripts.compare_runtimes --repeat 3
+```
+
 ## Reproduce INV-001–005
 
 Python 3.11+; no third-party packages or external repositories needed.

@@ -1,0 +1,13 @@
+{
+  "schema": "invariant.local-evidence.v1",
+  "base_commit": "e63929358190045d91c7d9146395da292bfe810f",
+  "base_tree": "c88b01bdfcd088522ff34f8d08d44d479a8f1ad4",
+  "scope": "candidate authoring and connector tree inspection only",
+  "bun": "not installed; not run",
+  "lean": "not installed; not run",
+  "python_suite": "not run; local direct GitHub DNS unavailable",
+  "cross_runtime": "not run",
+  "release_gate": "not run",
+  "performance": "not measured",
+  "production": "not admitted"
+}

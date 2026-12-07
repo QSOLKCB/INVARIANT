@@ -9,3 +9,5 @@
 - Use exact binary encodings for bitwise claims, including signed zero; distinguish value equality from byte equality.
 - Run the complete local suite; report exact commands, observed results and unexecuted checks. Retain failed cases and do not weaken gates.
 - Submit bounded changes for owner review; no automatic merge, release or tag.
+
+- Generation I release gate: use native Bun tests for the bounded computational lane; retain the complete Python oracle, Lean audit and cross-repository checks. Require measured cross-runtime parity before reporting speedup. No automatic tag or release.
