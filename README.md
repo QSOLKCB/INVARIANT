@@ -28,6 +28,10 @@ uv run --no-project python -m unittest discover -s tests -v
 
 The references are intentionally not a decoder. INV-002 reproduces the historical 81-to-20 sign work count in a synthetic workload; INV-003 preserves the conditional reuse theorem but records [historical key counterexamples](archive/QEC/cache-key-audit.md). Neither establishes complete QEC parity, timing improvement or mathematical novelty. INV-004 establishes a reflection-based reduction of the independent Hadamard recurrence, with known probability symmetry, signed-zero counterexamples and inconclusive timing; the tracker renderer is not qualified. See [INV-004](invariants/INV-004.md) for the characterization and optional donor check. INV-005 applies exact prefix refinement to immutable byte cohorts, motivated by [jdupes](archive/jdupes/README.md); logical work counts are not measured disk I/O or runtime. No release is asserted by this branch.
 
+## Optional formal models
+
+[THE FORMALIST](proofs/README.md) introduces Lean 4 candidate proofs for all five invariants. Kernel checking and the named-theorem dependency audit are pending local execution; Python remains dependency-free. Proof models do not establish concrete decoder, floating-point or filesystem correctness.
+
 **Correctness outranks speed.** Discover, falsify, derive, verify, then optimize.
 
 Apache-2.0 for original repository work; source provenance and upstream licensing remain separate.
