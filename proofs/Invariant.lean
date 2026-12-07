@@ -110,8 +110,12 @@ theorem walk_neg (a b : Int) (left right : ι → ι) (f : Field ι) :
     walk a b left right (negField f) = negField (walk a b left right f) := by
   funext i
   apply Prod.ext
-  · exact congrArg Prod.fst (coin_neg a b (f (right i)))
-  · exact congrArg Prod.snd (coin_neg a b (f (left i)))
+  · change (coin a b (negPair (f (right i)))).1 =
+      (negPair (coin a b (f (right i)))).1
+    exact congrArg Prod.fst (coin_neg a b (f (right i)))
+  · change (coin a b (negPair (f (left i)))).2 =
+      (negPair (coin a b (f (left i)))).2
+    exact congrArg Prod.snd (coin_neg a b (f (left i)))
 
 theorem walk_mirror (a b : Int) (left right reflect : ι → ι)
     (hR : ∀ i, reflect (right i) = left (reflect i))
