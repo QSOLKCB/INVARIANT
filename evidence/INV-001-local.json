@@ -1,0 +1,19 @@
+{
+  "schema": "invariant.local-evidence.v1",
+  "scope": "independent scalar reference only",
+  "command": "python -m unittest discover -s tests -v",
+  "python": "3.13.5",
+  "result": "pass",
+  "tests": 4,
+  "failures": 0,
+  "errors": 0,
+  "identity_input_combinations": 112,
+  "source_git_blobs": {
+    "invariants/inv001.py": "30d614bcecaf48b7135f35a0a291aaa06b380a1b",
+    "tests/test_inv001.py": "8a0e8590bbbcb811c8f80fddbdf5c772cec95b09"
+  },
+  "donor_tests": "not run",
+  "performance": "not measured",
+  "machine_checked_proof": "not run",
+  "novelty": "not assessed"
+}
