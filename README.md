@@ -1,54 +1,186 @@
-# INVARIANT — The Hidden Laws of Computation
+![INVARIANT — The Hidden Laws of Computation | QSOL-IMC | Generation I — THE INVARIANT CODEX v1.0.0](assets/invariant-banner.svg)
 
-**A QSOL-IMC research laboratory and executable catalog of invariants.**
+[![Release v1.0.0](https://img.shields.io/badge/release-v1.0.0-168a80)](https://github.com/QSOLKCB/INVARIANT/releases/tag/v1.0.0)
+[![License Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![Python 44 tests](https://img.shields.io/badge/Python-44%20tests-3776ab)](GETTING_STARTED.md#2-native-bun-and-independent-python)
+[![Bun 6 tests](https://img.shields.io/badge/Bun-6%20tests-111827)](GETTING_STARTED.md#2-native-bun-and-independent-python)
+[![Lean 28 theorems](https://img.shields.io/badge/Lean-28%20theorems-168a80)](proofs/README.md)
 
-Discover what remains unchanged. Prove why. Exploit what no longer needs to be computed.
+**An independent QSOL-IMC research laboratory and executable catalog of computational invariants.**
 
-INVARIANT preserves mathematical identities, computational equivalences, conservation laws and structural contracts, together with their validity domains, counterexamples, provenance and reproducible evidence. [OPT](https://github.com/QSOLKCB/OPT) catalogues transferable optimization mechanisms; INVARIANT establishes when the underlying relationships are valid. Domain repositories retain implementation authority.
+*Discover what remains unchanged. Prove why. Exploit what no longer needs to be computed.*
 
-## Founding catalog
+[Getting started](GETTING_STARTED.md) · [Invariant catalog](CATALOG.json) · [Research methodology](METHODOLOGY.md) · [Release notes](https://github.com/QSOLKCB/INVARIANT/releases/tag/v1.0.0) · [OPT](https://github.com/QSOLKCB/OPT)
 
-| ID | Name | Status |
+## What is INVARIANT?
+
+A computation may contain relationships that remain valid across changes of state, representation, parameters or execution strategy. When those relationships are precisely established, they can expose redundant work, reveal structural symmetries and define the boundaries of a correct optimization.
+
+INVARIANT studies mathematical identities, computational equivalences, conservation laws and necessary conditions. Each record binds its statement to a declared domain, assumptions, counterexamples, provenance, executable references and evidence limitations. Negative results are first-class research outcomes.
+
+INVARIANT is not an automatic theorem prover, a production decoder or a general-purpose optimizer. It investigates the conditions under which a transformation is correct. [OPT](https://github.com/QSOLKCB/OPT) catalogues mechanisms for exploiting those conditions; target repositories retain implementation authority and must independently validate performance and semantics.
+
+## Generation I — THE INVARIANT CODEX
+
+The [v1.0.0 release](https://github.com/QSOLKCB/INVARIANT/releases/tag/v1.0.0) completes all eight Generation I missions. The following figures describe the owner-qualified release, not a live CI badge or a new execution of the development branch.
+
+| Release evidence | Result |
+| --- | ---: |
+| Merged development milestones | 8 / 8 |
+| Founding invariant records | 5 |
+| Python regression tests | 44 / 44 |
+| Native Bun tests | 6 / 6 |
+| Named Lean theorem audits | 28 / 28 |
+| Cross-runtime workload cases per invocation | 26,961 |
+| Matching computational digest streams | 6 / 6 |
+| Hunter example receipt replays | 2 / 2 |
+| Integrated qualification gates | 12 / 12 |
+| Frozen historical files checked | 45 |
+| OPT source and target file bindings | 23 / 23 |
+
+No third-party application packages are required. Python, Bun, Git and the pinned Lean toolchain are separate runtime/tooling requirements.
+
+**[Start here → GETTING_STARTED.md](GETTING_STARTED.md)**
+
+The guide contains the exact release checkout, toolchain setup, all verification commands, both Hunter experiments, performance comparison, pinned OPT setup, qualification receipts and troubleshooting.
+
+## The founding catalog
+
+| Record | Relationship | Application boundary |
 | --- | --- | --- |
-| [INV-001](invariants/INV-001.md) | Algebraic Baseline Equivalence | Derived scalar identity; reference tested; historical decoder evidence |
-| [INV-002](invariants/INV-002.md) | Trace-Indexed Sign/CRC Reuse | Derived; reference tested |
-| [INV-003](invariants/INV-003.md) | Cross-Call Deterministic Reuse | Conditional reference tested; historical key claim blocked |
-| [INV-004](invariants/INV-004.md) | The Mirror Walk | Derived; reference tested; isolated donor comparison; signed-zero boundary |
-| [INV-005](invariants/INV-005.md) | Monotonic Prefix Partition Refinement | Derived; reference tested; external source audit |
+| [INV-001 — Algebraic Baseline Equivalence](invariants/INV-001.md) | Exact identity-parameter specialization | Near-one is not one; the scalar reference is not a complete decoder proof. |
+| [INV-002 — Trace-Indexed Sign/CRC Reuse](invariants/INV-002.md) | Pure transformation and absolute-index alignment | Precomputation can cost more for narrow windows; CRC collisions are not identity. |
+| [INV-003 — Cross-Call Deterministic Reuse](invariants/INV-003.md) | Sufficient semantic key implies equal observations | Preserve shape, type, signed zero and validation order; historical donor key claim remains blocked. |
+| [INV-004 — The Mirror Walk](invariants/INV-004.md) | Operator anticommutation and inductive reconstruction | Requires reflection-compatible shifts and initial-state relation; numerical equality is not signed-zero or PCM byte equality. |
+| [INV-005 — Monotonic Prefix Partition Refinement](invariants/INV-005.md) | Longer exact prefixes refine shorter equivalence classes | Immutable byte cohorts only; filesystem mutation and nontransitive action eligibility remain separate. |
 
-[Machine-readable catalog](CATALOG.json) · [Historical QEC provenance](archive/QEC/README.md) · [Methodology](METHODOLOGY.md) · [Roadmap](ROADMAP.md) · [Agent instructions](AGENTS.md).
+The [machine-readable catalog](CATALOG.json) is the authoritative record of individual evidence classifications. Every record has a corresponding formal model; production admission and mathematical novelty are not inferred from finite tests or model proofs.
 
-## v1.0.0 candidate — THE INVARIANT CODEX
+### Selected computational findings
 
-Native Bun verification covers the fixed computational workload across all five invariants; the original Python suite remains the independent oracle and Lean remains the formal gate. See [release qualification](docs/CODEX.md). No performance promotion or release tag is implied.
+| Mechanism | Baseline | Candidate | Scope |
+| --- | ---: | ---: | --- |
+| Trace sign computations | 81 | 20 | Synthetic five-observation workload |
+| Trace CRC computations | 24 | 20 | Same workload |
+| Mirror Walk independent scalar recurrence outputs | 64,512 | 32,256 | 63 sites, 256 steps; excludes reconstruction |
+| Prefix confirmation logical byte accesses | 126 MiB | 64 MiB | 64 identical 1 MiB immutable entries; representative-star model |
 
-```sh
-bun test ./bun-tests/codex.test.mjs
-uv run --no-project python -m scripts.compare_runtimes --repeat 3
-```
+The 75.31% sign-work reduction, 50% recurrence-output reduction and 49.21% logical-byte reduction are **work counts**, not transferable wall-time or physical I/O measurements. See the individual invariant records for neutral cases, counterexamples and the costs that remain.
 
-## Reproduce INV-001–005
+## Three verification lanes
 
-Python 3.11+; no third-party packages or external repositories needed.
+| Lane | Implementation | Purpose |
+| --- | --- | --- |
+| Native Bun | [bun/](bun/) and [bun-tests/](bun-tests/) | Bounded computational references, binary64 encodings, BigInt, CRC32 and SHA-256 digest streams |
+| Independent Python | [invariants/](invariants/) and [tests/](tests/) | Standard-library references, exhaustive finite oracles, negative cases, Hunter and integrity tools |
+| Formal Lean 4 | [proofs/Invariant.lean](proofs/Invariant.lean) | 28 named theorems and transitive axiom audit of their mathematical models |
 
-```sh
-uv run --no-project python -m unittest discover -s tests -v
-```
+The release's Lean audit completed with no dependency on `sorryAx` or `Classical.choice`. Its permitted standard axiom set is documented in [THE FORMALIST](proofs/README.md), and is separate from OPT's frozen formal trust boundary.
 
-The references are intentionally not a decoder. INV-002 reproduces the historical 81-to-20 sign work count in a synthetic workload; INV-003 preserves the conditional reuse theorem but records [historical key counterexamples](archive/QEC/cache-key-audit.md). Neither establishes complete QEC parity, timing improvement or mathematical novelty. INV-004 establishes a reflection-based reduction of the independent Hadamard recurrence, with known probability symmetry, signed-zero counterexamples and inconclusive timing; the tracker renderer is not qualified. See [INV-004](invariants/INV-004.md) for the characterization and optional donor check. INV-005 applies exact prefix refinement to immutable byte cohorts, motivated by [jdupes](archive/jdupes/README.md); logical work counts are not measured disk I/O or runtime. No release is asserted by this branch.
+Bun does not replace the Python API or the proof kernel. Cross-runtime comparison hashes the same declared ordered workload from independent implementations, preserving binary64 encodings (including signed zeros) and exact integer values. Matching digests are bounded computational evidence, not a universal proof.
 
-## Optional formal models
+### BUN-001 — Measured runtime comparison
 
-[THE FORMALIST](proofs/README.md) introduces Lean 4 candidate proofs for all five invariants. The owner reported the complete 28-theorem kernel/dependency audit on the exact corrective source; [owner evidence](evidence/INV-GEN-005-owner.json) records its scope. Python remains dependency-free. Proof models do not establish concrete decoder, floating-point or filesystem correctness.
+Owner-reported release qualification used an AMD Ryzen 9 5950X, Ubuntu 26.04.1 LTS, Python 3.13.14 and Bun 1.4.5. Five invocations of each runtime were executed in alternating order.
 
-## Discover and falsify candidates
+| Runtime | Median elapsed time |
+| --- | ---: |
+| Python 3.13.14 | 1,679.821 ms |
+| Bun 1.4.5 | 1,254.613 ms |
 
-[THE HUNTER](docs/HUNTER.md) searches explicit finite-state tables and exact integer matrices for conservation, key relationships and operator symmetries. It retains counterexample witnesses and replayable SHA-256-bound receipts. Run the examples without Lean or external dependencies; a finite result never promotes itself to a catalog invariant.
+**1.339× Python/Bun elapsed-time ratio · 25.31% less elapsed time for Bun.**
 
-## INVARIANT → OPT
+All six result streams matched across ten invocations (269,610 case executions). This comparison includes process startup, computation, serialization and hashing. It is specific to these implementations, this workload and the measured host; it does not establish a universal runtime ranking or a 25.31% reduction in total qualification time. Raw samples are retained in the owner's local receipt, not bundled in the release.
 
-[THE CONVERGENCE](docs/CONVERGENCE.md) maps the five invariant records to OPT, including two new bounded exact references. The offline [transfer manifest](transfer/CONVERGENCE.json) binds the reviewed source and target bytes; it does not grant production admission. The owner-reported complete Hunter regression and replay evidence is preserved separately.
+## THE HUNTER — Discover and falsify
 
-**Correctness outranks speed.** Discover, falsify, derive, verify, then optimize.
+The [Hunter](docs/HUNTER.md) enumerates eight hypothesis families over explicit finite-state tables and exact integer matrices: conservation, sufficient keys, necessary discriminators, transition commutation, observation invariance, observation anti-invariance, matrix commutation and anticommutation.
 
-Apache-2.0 for original repository work; source provenance and upstream licensing remain separate.
+The two founding experiments evaluate 42 hypotheses in 149 equality comparisons; 21 hold on the admitted domain and 21 are refuted. Every refuted hypothesis retains a concrete first counterexample. Both complete receipts are reproducible.
+
+The engine uses bounded, data-only JSON models, not arbitrary executable expressions. A surviving hypothesis receives `holds_on_domain`, never automatic admission as a universal invariant. Input, engine identity, results and receipt hashes are independently replayed.
+
+Explore the [finite-state example](examples/hunt-finite.json), [matrix example](examples/hunt-matrices.json) or [getting-started experiments](GETTING_STARTED.md#4-discover-and-falsify-with-the-hunter).
+
+## THE CONVERGENCE — INVARIANT × OPT
+
+| INVARIANT | OPT record | Transfer |
+| --- | --- | --- |
+| INV-001 | [OPT-INV-001](https://github.com/QSOLKCB/OPT/blob/c01ba77281306046d737136095f7a7671c3d7340/optimizations/OPT-INV-001-invariant-driven-reuse.md) | Existing invariant-driven reuse |
+| INV-002 | [OPT-FAN-001](https://github.com/QSOLKCB/OPT/blob/c01ba77281306046d737136095f7a7671c3d7340/optimizations/OPT-FAN-001-shared-materialization-fanout.md) | Existing shared materialization |
+| INV-003 | [OPT-ID-001](https://github.com/QSOLKCB/OPT/blob/c01ba77281306046d737136095f7a7671c3d7340/optimizations/OPT-ID-001-semantic-identity-before-reuse.md) | Existing semantic identity |
+| INV-004 | [OPT-INV-003](https://github.com/QSOLKCB/OPT/blob/c01ba77281306046d737136095f7a7671c3d7340/optimizations/OPT-INV-003-symmetry-based-state-reconstruction.md) | New bounded symmetry reconstruction |
+| INV-005 | [OPT-INV-004](https://github.com/QSOLKCB/OPT/blob/c01ba77281306046d737136095f7a7671c3d7340/optimizations/OPT-INV-004-monotonic-prefix-partition-refinement.md) | New bounded prefix refinement |
+
+The qualified OPT snapshot contains 33 optimization records, including five frozen foundational records. Its previous full suite passed 173 tests; the final Codex gate checks its exact tree, catalog, four focused transfer tests and 23 cross-repository file bindings. No runtime dependency between the two repositories is introduced.
+
+See [transfer assessment](docs/CONVERGENCE.md), [binding manifest](transfer/CONVERGENCE.json) and [owner convergence evidence](evidence/INV-GEN-007-owner.json).
+
+## Research workflow
+
+1. **Discover** — Identify a candidate relationship and pin its original source.
+2. **Falsify** — Seek counterexamples, domain boundaries and stronger false claims.
+3. **Derive** — State the exact assumptions, argument and conclusion.
+4. **Verify** — Compare independent references, preserving required observables.
+5. **Formalise** — Prove precisely scoped models when appropriate.
+6. **Characterize** — Count work and measure full lifecycle cost separately.
+7. **Transfer and admit** — Preserve the contract, require target evidence and owner review.
+
+See [METHODOLOGY.md](METHODOLOGY.md) and [AGENTS.md](AGENTS.md) for the research and contribution rules.
+
+## Generation I missions
+
+| Mission | Development target | Result |
+| --- | --- | --- |
+| [INV-GEN-001 — THE FOUNDATIONS](https://github.com/QSOLKCB/INVARIANT/pull/1) | v0.1.0 | Methodology and INV-001 |
+| [INV-GEN-002 — THE ORIGINS](https://github.com/QSOLKCB/INVARIANT/pull/2) | v0.2.0 | INV-002 and INV-003 |
+| [INV-GEN-003 — THE MIRROR WALK](https://github.com/QSOLKCB/INVARIANT/pull/3) | v0.3.0 | INV-004 |
+| [INV-GEN-004 — THE OUTSIDER](https://github.com/QSOLKCB/INVARIANT/pull/4) | v0.4.0 | INV-005 |
+| [INV-GEN-005 — THE FORMALIST](https://github.com/QSOLKCB/INVARIANT/pull/5) | v0.5.0 | Lean model proofs |
+| [INV-GEN-006 — THE HUNTER](https://github.com/QSOLKCB/INVARIANT/pull/6) | v0.6.0 | Bounded discovery engine |
+| [INV-GEN-007 — THE CONVERGENCE](https://github.com/QSOLKCB/INVARIANT/pull/7) | v0.7.0 | OPT transfer |
+| [INV-GEN-008 — THE INVARIANT CODEX](https://github.com/QSOLKCB/INVARIANT/pull/8) | v1.0.0 | Qualified release |
+
+**Generation I is complete.** The intermediate version numbers are development targets, not claims that separate tags were published. [ROADMAP.md](ROADMAP.md) and earlier mission documents are preserved as historical records; the release and this overview supersede their pre-release status language.
+
+## Repository map
+
+| Location | Purpose |
+| --- | --- |
+| [GETTING_STARTED.md](GETTING_STARTED.md) | Setup, reproduction, troubleshooting and receipts |
+| [invariants/](invariants/) | Five research records and Python references |
+| [bun/](bun/) / [bun-tests/](bun-tests/) | Native computational lane |
+| [proofs/](proofs/) | Lean model and audit |
+| [hunter/](hunter/) / [examples/](examples/) | Discovery engine and finite models |
+| [scripts/](scripts/) / [tests/](tests/) | Verification, characterization and qualification |
+| [evidence/](evidence/) | Historical local and owner-reported evidence |
+| [transfer/](transfer/) | Pinned cross-repository manifest |
+| [archive/](archive/) | [QEC provenance](archive/QEC/README.md), [cache-key audit](archive/QEC/cache-key-audit.md) and [jdupes source assessment](archive/jdupes/README.md) |
+| [docs/](docs/) | Historical mission specifications, including [THE CODEX](docs/CODEX.md) |
+
+## Released source and qualification identity
+
+| Field | Value |
+| --- | --- |
+| Release | [v1.0.0 — THE INVARIANT CODEX](https://github.com/QSOLKCB/INVARIANT/releases/tag/v1.0.0) |
+| Qualified commit | `226899b0745d7e052647ec87baf8501feeaefe56` |
+| Qualified tree | `948f5f1c257ec4fa45996b5a10ed5fca188c715f` |
+| Owner-reported qualification receipt SHA-256 | `bd2f1b37b156c8984d4d2abd92e4779289a9c001a40296d4863ab737c9c726ab` |
+| Qualified OPT commit | `130eb90c1889d89bab19df27b3afd68e5f06796c` |
+| Qualified OPT tree | `c9816e14b8cdc76d125cfda7a97fe4c0de22e5bf` |
+
+The owner reported `INVARIANT_CODEX_QUALIFIED` after all twelve gates passed. The receipt digest identifies the canonical payload, not a signature or the hash of the pretty-printed receipt file. Later documentation commits do not alter the tagged release or inherit its exact whole-tree receipt. Use the release tag and the pinned OPT checkout to reproduce the qualified source.
+
+## Contributing and citation
+
+Contributions should preserve record identities and historical counterexamples, pin the source revision, describe the exact domain and observable contract, and include independent tests and reproduction commands. Submit bounded changes for review; do not silently broaden a proof, promote a donor claim or rewrite existing evidence.
+
+When citing the research, identify the release tag, invariant ID, qualified commit and the specific evidence supporting the claim. See the [release notes](https://github.com/QSOLKCB/INVARIANT/releases/tag/v1.0.0) and the individual records.
+
+Original repository work is licensed under the [Apache License 2.0](LICENSE). External provenance and licensing remain separate. The jdupes assessment is source research, not an upstream implementation change.
+
+---
+
+**QSOL-IMC — Correctness outranks speed.**
+
+*Discover what remains unchanged. Prove why. Exploit what no longer needs to be computed.*
