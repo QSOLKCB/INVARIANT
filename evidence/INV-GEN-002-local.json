@@ -1,0 +1,33 @@
+{
+  "schema": "invariant.local-evidence.v1",
+  "scope": "complete standalone Python reference suite; not donor execution",
+  "command": "uv run --no-project python -m unittest discover -s tests -v",
+  "python": "3.13.5",
+  "result": "pass",
+  "tests": 13,
+  "failures": 0,
+  "errors": 0,
+  "asymmetric_window_cases": 1701,
+  "synthetic_counts": {
+    "signs": {
+      "inline": 81,
+      "reuse": 20
+    },
+    "crc": {
+      "inline": 24,
+      "reuse": 20
+    }
+  },
+  "source_git_blobs": {
+    "invariants/inv001.py": "30d614bcecaf48b7135f35a0a291aaa06b380a1b",
+    "invariants/inv002.py": "9c436554919380ddb2e9ea17a311433c15dd9bc6",
+    "invariants/inv003.py": "85887f5fb91ff0e3f10bc4a31b3535733cf4405d",
+    "tests/test_inv001.py": "8a0e8590bbbcb811c8f80fddbdf5c772cec95b09",
+    "tests/test_origins.py": "d8d6fb293ef1b7a1a00b1b41ae6598c1f0fc0173"
+  },
+  "donor_tests": "not run",
+  "donor_audit": "source inspection and independent model",
+  "performance": "not measured",
+  "machine_checked_proof": "not run",
+  "novelty": "not assessed"
+}
