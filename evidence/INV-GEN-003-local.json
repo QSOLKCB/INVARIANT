@@ -1,0 +1,92 @@
+{
+  "schema": "invariant.local-evidence.v1",
+  "scope": "standalone reference suite and isolated source-pinned donor walk, not renderer",
+  "python": "3.13.5",
+  "command": "uv run --no-project python -m unittest discover -s tests -v",
+  "result": "pass",
+  "tests": 19,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 0.501,
+  "source_git_blobs": {
+    "invariants/inv001.py": "30d614bcecaf48b7135f35a0a291aaa06b380a1b",
+    "invariants/inv002.py": "9c436554919380ddb2e9ea17a311433c15dd9bc6",
+    "invariants/inv003.py": "85887f5fb91ff0e3f10bc4a31b3535733cf4405d",
+    "invariants/inv004.py": "bae83efe67ac4094578c4e3f532ff899e1a8cb49",
+    "tests/test_inv001.py": "8a0e8590bbbcb811c8f80fddbdf5c772cec95b09",
+    "tests/test_origins.py": "d8d6fb293ef1b7a1a00b1b41ae6598c1f0fc0173",
+    "tests/test_mirror.py": "be54eb96f3597004e3bbf00c5b945040de3973f5",
+    "scripts/characterize_mirror.py": "688f14dacc84444f465827eafc93bba2f667a9e9"
+  },
+  "characterization": {
+    "command": "uv run --no-project python -m scripts.characterize_mirror --repetitions 7",
+    "states": 15934,
+    "component_comparisons": 2103288,
+    "signed_zero_differences": 22753,
+    "max_reflection_error": 1.1102230246251565e-16,
+    "max_norm_error": 3.6193270602780103e-14,
+    "max_walk": {
+      "sites": 63,
+      "steps": 256,
+      "full_updates": 64512,
+      "reduced_updates": 32256
+    },
+    "timing": {
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+      "python": "3.13.5",
+      "workload": "63 sites, 256 steps, all-step probability readout and SHA256",
+      "samples_ns": {
+        "full": [
+          7607934,
+          8049290,
+          8086004,
+          7651510,
+          7489919,
+          7735504,
+          7709756
+        ],
+        "reduced": [
+          7913167,
+          7441948,
+          7314158,
+          7332675,
+          7965926,
+          7677238,
+          7624539
+        ]
+      },
+      "medians_ns": {
+        "full": 7709756,
+        "reduced": 7624539
+      },
+      "probability_sha256": "86ed7592f253659dd11930703393176a39a9508b811c958880595686a296acfc"
+    }
+  },
+  "donor_fragment": {
+    "engine": "isolated V8",
+    "source_blob": "73172ee24c5c703a8e7856546dfdd69681800910",
+    "steps": [
+      0,
+      1,
+      2,
+      3,
+      7,
+      31,
+      64,
+      127,
+      256
+    ],
+    "cases": 558,
+    "components": 73656,
+    "signed_zero_differences": 5000,
+    "snapshots": 6448,
+    "amplitude_value_mismatches": 0,
+    "snapshot_probability_mismatches": 0,
+    "cli_wrapper": "not run",
+    "full_module": "not run"
+  },
+  "production": "not run",
+  "pcm": "not run",
+  "machine_checked_proof": "not run",
+  "novelty": "not established; prior symmetry literature identified"
+}
