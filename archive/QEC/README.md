@@ -16,4 +16,4 @@ The same registry lists QSOL-PHI-INV-004, QSOL-E8-INV-005, QSOL-OURO-INV-006 and
 
 Source releases report 3,779 passed / 8 skipped for v68.4.1, a reduction of sign evaluations from 81 to 20 for v68.5.0, and 114 passing tests for v68.6.2. These are donor-reported results, not newly reproduced measurements.
 
-Generation II records the [pinned v68.6.2 cache-key audit](cache-key-audit.md). Its unrestricted donor claim is blocked; the conditional theorem and narrower independent reference remain valid. The identifier conflict was also confirmed in the actual v68.5.0 tag registry.
+Generation I, phase 002 records the [pinned v68.6.2 cache-key audit](cache-key-audit.md). Its unrestricted donor claim is blocked; the conditional theorem and narrower independent reference remain valid. The identifier conflict was also confirmed in the actual v68.5.0 tag registry.
