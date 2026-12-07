@@ -1,0 +1,78 @@
+{
+  "schema": "invariant.convergence.v1",
+  "claim": "reviewed reference transfer only; target production admission not established",
+  "invariant": {
+    "repository": "QSOLKCB/INVARIANT",
+    "commit": "a9ab64ac2a4c9cf7eb4d94587f992e89cdf4ad25",
+    "tree": "37282785dd791dd97c16f4997573a399906c5f93",
+    "files": {
+      "invariants/INV-001.md": "e571380a21d0b7fce7321018ba41600e361bc87b",
+      "invariants/INV-002.md": "093bd1a9a618856790ab0413ba9c6a072205a814",
+      "invariants/INV-003.md": "74170600c8bb86bd885d7fb9af1840648440bd26",
+      "invariants/INV-004.md": "68a702a9e2ce260b92e6fbc3e67993c615a5a1cd",
+      "invariants/INV-005.md": "2a01e71f3deeb44b5bef38064ed9caef805b2141",
+      "invariants/inv001.py": "30d614bcecaf48b7135f35a0a291aaa06b380a1b",
+      "invariants/inv002.py": "9c436554919380ddb2e9ea17a311433c15dd9bc6",
+      "invariants/inv003.py": "85887f5fb91ff0e3f10bc4a31b3535733cf4405d",
+      "invariants/inv004.py": "bae83efe67ac4094578c4e3f532ff899e1a8cb49",
+      "invariants/inv005.py": "c6ca170f0af23828f3353e57aa01b9b8ccf1916d",
+      "proofs/Invariant.lean": "333f5379e6d8d87bf16d5daf090c4d1d348def69",
+      "lean-toolchain": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+      "evidence/INV-GEN-005-owner.json": "6a36ef9d142451f8ed140d376d2fccf83c20b7b7",
+      "evidence/INV-GEN-006-local.json": "7d7194e7acfaa5b0dd7d7e3b856fc6da7e7a7f98"
+    }
+  },
+  "opt": {
+    "repository": "QSOLKCB/OPT",
+    "commit": "c01ba77281306046d737136095f7a7671c3d7340",
+    "tree": "c9816e14b8cdc76d125cfda7a97fe4c0de22e5bf",
+    "files": {
+      "optimizations/OPT-INV-001-invariant-driven-reuse.md": "be2332cd9759bc4f94ac579ac95b83bb166bca82",
+      "optimizations/OPT-FAN-001-shared-materialization-fanout.md": "b464d17be411ea899151f76213c1499da7cb17e6",
+      "optimizations/OPT-ID-001-semantic-identity-before-reuse.md": "8446b27f266685ade0f5b044a23a10ace8b8e971",
+      "optimizations/OPT-INV-003-symmetry-based-state-reconstruction.md": "9553b017e7232bea358b9a9af3894b4087279d60",
+      "optimizations/OPT-INV-004-monotonic-prefix-partition-refinement.md": "89fb1b4685d8b6fff47388668306f364ced21175",
+      "examples/invariant_convergence.py": "cc9ed1e4636bc1de1b9ef5084956b10ab600bb7d",
+      "tests/test_invariant_convergence.py": "b860158f04c8915a402a880c5d6748c95ab7350b",
+      "sources/INVARIANT-CONVERGENCE.md": "10ebdd03512a4ad09375889c2e5c55faf300b0cf",
+      "examples/evidence/invariant-convergence-local.json": "20ba54e6ce0c3df41a103f383d143dc76634c80c"
+    }
+  },
+  "mappings": [
+    {
+      "invariant": "INV-001",
+      "target": "OPT-INV-001",
+      "target_path": "optimizations/OPT-INV-001-invariant-driven-reuse.md",
+      "disposition": "existing_record_cross_reference",
+      "production": "not_admitted"
+    },
+    {
+      "invariant": "INV-002",
+      "target": "OPT-FAN-001",
+      "target_path": "optimizations/OPT-FAN-001-shared-materialization-fanout.md",
+      "disposition": "existing_record_cross_reference",
+      "production": "not_admitted"
+    },
+    {
+      "invariant": "INV-003",
+      "target": "OPT-ID-001",
+      "target_path": "optimizations/OPT-ID-001-semantic-identity-before-reuse.md",
+      "disposition": "existing_record_cross_reference",
+      "production": "not_admitted"
+    },
+    {
+      "invariant": "INV-004",
+      "target": "OPT-INV-003",
+      "target_path": "optimizations/OPT-INV-003-symmetry-based-state-reconstruction.md",
+      "disposition": "new_bounded_reference",
+      "production": "not_admitted"
+    },
+    {
+      "invariant": "INV-005",
+      "target": "OPT-INV-004",
+      "target_path": "optimizations/OPT-INV-004-monotonic-prefix-partition-refinement.md",
+      "disposition": "new_bounded_reference",
+      "production": "not_admitted"
+    }
+  ]
+}
