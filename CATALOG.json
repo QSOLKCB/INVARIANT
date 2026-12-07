@@ -71,11 +71,23 @@
     {
       "id": "INV-004",
       "name": "The Mirror Walk",
-      "status": "candidate_unqualified",
+      "status": "reference_tested",
       "source": {
         "repository": "QSOLKCB/QUANTUM-TRACKER-III",
         "commit": "02f56e07069abeca46770143a60645d9f31f3e58",
-        "path": "src/quantum.js"
+        "path": "src/quantum.js",
+        "tree": "30e6bac54442aab119673e6446492b2202495d70",
+        "blob": "73172ee24c5c703a8e7856546dfdd69681800910"
+      },
+      "classification": "operator_symmetry_state_reconstruction",
+      "record": "invariants/INV-004.md",
+      "evidence": {
+        "derivation": "exact_arithmetic_operator_anticommutation",
+        "reference": "pass",
+        "donor": "isolated_walk_function_selected_cases_numeric_parity_signed_zero_differences",
+        "production": "not_run",
+        "performance": "local_paired_observations_inconclusive",
+        "novelty": "not_established_prior_symmetry_literature"
       }
     }
   ]
