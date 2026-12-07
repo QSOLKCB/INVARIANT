@@ -1,0 +1,44 @@
+{
+  "schema": "invariant.local-evidence.v1",
+  "scope": "seven new Hunter tests in isolated local workspace; inherited suite not rerun",
+  "base_commit": "c7d7107e1a9c054d8c66594db3890270000ef2e4",
+  "base_tree": "c504137d180a67cf3fb850c27bad353236b006ce",
+  "python": "3.13.5",
+  "uv": "0.10.0",
+  "command": "uv run --no-project python -m unittest discover -s tests -v",
+  "tests": 7,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 4.953,
+  "finite_oracle_cases": 1728,
+  "matrix_oracle_cases": 81,
+  "source_git_blobs": {
+    "hunter/core.py": "11bca72ba9efeaef512ff2089fddc2c0ba8e74fa",
+    "hunter/__main__.py": "5dce8f37456cfaf15c215a0c2001c381fab15382",
+    "tests/test_hunter.py": "1dd30dadddc0d1fd9f870dab98771942f83db63d",
+    "examples/hunt-finite.json": "0a7e30a5e1faaea96bb0bf9c8ddaa7ce957e84c9",
+    "examples/hunt-matrices.json": "a155814d407fa587e856dfcee563702194ef8bbc"
+  },
+  "engine_sha256": "08f4f64d01c184149016aa53e8e2e15491d78249365f3aa86686df1fe0d4efb5",
+  "examples": {
+    "finite": {
+      "hypotheses": 30,
+      "checks": 101,
+      "holds": 12,
+      "refuted": 18,
+      "receipt_sha256": "7a7599ae2677f74cfea2f526baf5cd00f226e53c48a8e2698c5c95835d3ff9b9",
+      "replay": "pass"
+    },
+    "matrices": {
+      "hypotheses": 12,
+      "checks": 48,
+      "holds": 9,
+      "refuted": 3,
+      "receipt_sha256": "fdb46703b0dcf2a6a51d2d42b6d2d11dc941382e66a6e8b3ed8f3827340336c3",
+      "replay": "pass"
+    }
+  },
+  "inherited_suite": "not rerun; 24 tests unchanged; network DNS prevents local clone",
+  "lean": "not rerun; existing owner evidence preserved separately",
+  "production": "not run"
+}

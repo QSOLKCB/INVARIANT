@@ -1,0 +1,10 @@
+{
+  "schema": "invariant.hunt.v1",
+  "kind": "matrices",
+  "operators": {
+    "coin": [[3, 4], [4, -3]],
+    "quarter": [[0, -1], [1, 0]],
+    "identity": [[1, 0], [0, 1]],
+    "zero": [[0, 0], [0, 0]]
+  }
+}

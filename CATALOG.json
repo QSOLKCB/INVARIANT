@@ -17,8 +17,10 @@
         "formal": {
           "source": "proofs/Invariant.lean",
           "scope": "exact_int_identity_and_iterate_congruence",
-          "status": "authored_not_checked",
-          "toolchain": "leanprover/lean4:v4.33.1"
+          "status": "owner_reported_kernel_checked",
+          "toolchain": "leanprover/lean4:v4.33.1",
+          "evidence": "evidence/INV-GEN-005-owner.json",
+          "source_blob": "333f5379e6d8d87bf16d5daf090c4d1d348def69"
         }
       },
       "source": {
@@ -52,8 +54,10 @@
         "formal": {
           "source": "proofs/Invariant.lean",
           "scope": "indexed_transform_and_tail_alignment",
-          "status": "authored_not_checked",
-          "toolchain": "leanprover/lean4:v4.33.1"
+          "status": "owner_reported_kernel_checked",
+          "toolchain": "leanprover/lean4:v4.33.1",
+          "evidence": "evidence/INV-GEN-005-owner.json",
+          "source_blob": "333f5379e6d8d87bf16d5daf090c4d1d348def69"
         }
       }
     },
@@ -81,8 +85,10 @@
         "formal": {
           "source": "proofs/Invariant.lean",
           "scope": "conditional_cache_and_negative_flattening",
-          "status": "authored_not_checked",
-          "toolchain": "leanprover/lean4:v4.33.1"
+          "status": "owner_reported_kernel_checked",
+          "toolchain": "leanprover/lean4:v4.33.1",
+          "evidence": "evidence/INV-GEN-005-owner.json",
+          "source_blob": "333f5379e6d8d87bf16d5daf090c4d1d348def69"
         }
       }
     },
@@ -109,8 +115,10 @@
         "formal": {
           "source": "proofs/Invariant.lean",
           "scope": "integer_coin_reflection_and_iterate_reconstruction",
-          "status": "authored_not_checked",
-          "toolchain": "leanprover/lean4:v4.33.1"
+          "status": "owner_reported_kernel_checked",
+          "toolchain": "leanprover/lean4:v4.33.1",
+          "evidence": "evidence/INV-GEN-005-owner.json",
+          "source_blob": "333f5379e6d8d87bf16d5daf090c4d1d348def69"
         }
       }
     },
@@ -137,8 +145,10 @@
         "formal": {
           "source": "proofs/Invariant.lean",
           "scope": "finite_byte_prefix_refinement",
-          "status": "authored_not_checked",
-          "toolchain": "leanprover/lean4:v4.33.1"
+          "status": "owner_reported_kernel_checked",
+          "toolchain": "leanprover/lean4:v4.33.1",
+          "evidence": "evidence/INV-GEN-005-owner.json",
+          "source_blob": "333f5379e6d8d87bf16d5daf090c4d1d348def69"
         }
       }
     }
