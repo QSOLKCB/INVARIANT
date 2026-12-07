@@ -1,0 +1,55 @@
+{
+  "schema": "invariant.local-evidence.v1",
+  "scope": "complete standalone reference suite; external source inspection only",
+  "command": "uv run --no-project python -m unittest discover -s tests -v",
+  "python": "3.13.5",
+  "uv": "0.10.0",
+  "result": "pass",
+  "tests": 24,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 0.6,
+  "exhaustive_input_block_cases": 8403,
+  "source_git_blobs": {
+    "invariants/inv001.py": "30d614bcecaf48b7135f35a0a291aaa06b380a1b",
+    "invariants/inv002.py": "9c436554919380ddb2e9ea17a311433c15dd9bc6",
+    "invariants/inv003.py": "85887f5fb91ff0e3f10bc4a31b3535733cf4405d",
+    "invariants/inv004.py": "bae83efe67ac4094578c4e3f532ff899e1a8cb49",
+    "invariants/inv005.py": "c6ca170f0af23828f3353e57aa01b9b8ccf1916d",
+    "tests/test_inv001.py": "8a0e8590bbbcb811c8f80fddbdf5c772cec95b09",
+    "tests/test_origins.py": "d8d6fb293ef1b7a1a00b1b41ae6598c1f0fc0173",
+    "tests/test_mirror.py": "be54eb96f3597004e3bbf00c5b945040de3973f5",
+    "tests/test_outsider.py": "364abd9a98929440532c655cf7e9c8c9653760cc"
+  },
+  "logical_byte_accesses": {
+    "identical_64": {
+      "representative": 132120576,
+      "refine": 67108864,
+      "items": 64,
+      "length": 1048576,
+      "block": 4096
+    },
+    "pair": {
+      "representative": 6,
+      "refine": 6
+    },
+    "early_split": {
+      "representative": 22,
+      "refine": 11
+    },
+    "unique_sizes": {
+      "representative": 0,
+      "refine": 0
+    },
+    "collision_bucket": {
+      "representative": 16,
+      "refine": 8
+    }
+  },
+  "donor": "source inspection only",
+  "disk_io": "not measured",
+  "performance": "logical byte counts only; timing not measured",
+  "production": "not run",
+  "machine_checked_proof": "not run",
+  "novelty": "not established; prior work identified"
+}

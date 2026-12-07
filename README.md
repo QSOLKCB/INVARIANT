@@ -14,10 +14,11 @@ INVARIANT preserves mathematical identities, computational equivalences, conserv
 | [INV-002](invariants/INV-002.md) | Trace-Indexed Sign/CRC Reuse | Derived; reference tested |
 | [INV-003](invariants/INV-003.md) | Cross-Call Deterministic Reuse | Conditional reference tested; historical key claim blocked |
 | [INV-004](invariants/INV-004.md) | The Mirror Walk | Derived; reference tested; isolated donor comparison; signed-zero boundary |
+| [INV-005](invariants/INV-005.md) | Monotonic Prefix Partition Refinement | Derived; reference tested; external source audit |
 
 [Machine-readable catalog](CATALOG.json) · [Historical QEC provenance](archive/QEC/README.md) · [Methodology](METHODOLOGY.md) · [Roadmap](ROADMAP.md) · [Agent instructions](AGENTS.md).
 
-## Reproduce INV-001–004
+## Reproduce INV-001–005
 
 Python 3.11+; no third-party packages or external repositories needed.
 
@@ -25,7 +26,7 @@ Python 3.11+; no third-party packages or external repositories needed.
 uv run --no-project python -m unittest discover -s tests -v
 ```
 
-The references are intentionally not a decoder. INV-002 reproduces the historical 81-to-20 sign work count in a synthetic workload; INV-003 preserves the conditional reuse theorem but records [historical key counterexamples](archive/QEC/cache-key-audit.md). Neither establishes complete QEC parity, timing improvement or mathematical novelty. INV-004 establishes a reflection-based reduction of the independent Hadamard recurrence, with known probability symmetry, signed-zero counterexamples and inconclusive timing; the tracker renderer is not qualified. See [INV-004](invariants/INV-004.md) for the characterization and optional donor check. No release is asserted by this branch.
+The references are intentionally not a decoder. INV-002 reproduces the historical 81-to-20 sign work count in a synthetic workload; INV-003 preserves the conditional reuse theorem but records [historical key counterexamples](archive/QEC/cache-key-audit.md). Neither establishes complete QEC parity, timing improvement or mathematical novelty. INV-004 establishes a reflection-based reduction of the independent Hadamard recurrence, with known probability symmetry, signed-zero counterexamples and inconclusive timing; the tracker renderer is not qualified. See [INV-004](invariants/INV-004.md) for the characterization and optional donor check. INV-005 applies exact prefix refinement to immutable byte cohorts, motivated by [jdupes](archive/jdupes/README.md); logical work counts are not measured disk I/O or runtime. No release is asserted by this branch.
 
 **Correctness outranks speed.** Discover, falsify, derive, verify, then optimize.
 
