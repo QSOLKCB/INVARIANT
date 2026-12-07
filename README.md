@@ -30,7 +30,11 @@ The references are intentionally not a decoder. INV-002 reproduces the historica
 
 ## Optional formal models
 
-[THE FORMALIST](proofs/README.md) introduces Lean 4 candidate proofs for all five invariants. Kernel checking and the named-theorem dependency audit are pending local execution; Python remains dependency-free. Proof models do not establish concrete decoder, floating-point or filesystem correctness.
+[THE FORMALIST](proofs/README.md) introduces Lean 4 candidate proofs for all five invariants. The owner reported the complete 28-theorem kernel/dependency audit on the exact corrective source; [owner evidence](evidence/INV-GEN-005-owner.json) records its scope. Python remains dependency-free. Proof models do not establish concrete decoder, floating-point or filesystem correctness.
+
+## Discover and falsify candidates
+
+[THE HUNTER](docs/HUNTER.md) searches explicit finite-state tables and exact integer matrices for conservation, key relationships and operator symmetries. It retains counterexample witnesses and replayable SHA-256-bound receipts. Run the examples without Lean or external dependencies; a finite result never promotes itself to a catalog invariant.
 
 **Correctness outranks speed.** Discover, falsify, derive, verify, then optimize.
 

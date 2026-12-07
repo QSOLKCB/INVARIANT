@@ -1,0 +1,13 @@
+{
+  "schema": "invariant.hunt.v1",
+  "kind": "finite",
+  "next": [1, 2, 3, 0],
+  "observations": {
+    "constant": [7, 7, 7, 7],
+    "parity": [0, 1, 0, 1],
+    "signed": [1, 2, -1, -2],
+    "identity": [0, 1, 2, 3]
+  },
+  "maps": {"half_turn": [2, 3, 0, 1], "reflection": [0, 3, 2, 1]},
+  "target": "parity"
+}

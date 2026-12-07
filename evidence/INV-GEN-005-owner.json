@@ -1,0 +1,78 @@
+{
+  "schema": "invariant.owner-evidence.v1",
+  "scope": "owner-supplied terminal transcript for exact corrective PR head; not a new authoring-runtime Lean execution",
+  "commit": "be39abba973dd2dea89d6148459b2e17c1aed0f5",
+  "merged_commit": "c7d7107e1a9c054d8c66594db3890270000ef2e4",
+  "merged_tree": "c504137d180a67cf3fb850c27bad353236b006ce",
+  "proof_source_git_blob": "333f5379e6d8d87bf16d5daf090c4d1d348def69",
+  "toolchain": "leanprover/lean4:v4.33.1",
+  "compiler_commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "command": "lean proofs/Invariant.lean",
+  "marker": "INVARIANT_FORMAL_AUDIT_COMPLETE theorems=28",
+  "reported_errors": 0,
+  "exit_status": "not separately printed",
+  "theorems": 28,
+  "dependencies": {
+    "baseline_identity": [
+      "propext"
+    ],
+    "equal_steps_equal_histories": [],
+    "trace_reuse": [],
+    "tail_reuse": [
+      "propext",
+      "Quot.sound"
+    ],
+    "observation_reuse": [],
+    "zero_sign": [],
+    "factorization_sufficient": [],
+    "cache_hit_sound": [],
+    "invalid_never_hits": [],
+    "valid_hit": [],
+    "flattening_not_injective": [],
+    "coin_quarter": [
+      "propext",
+      "Quot.sound"
+    ],
+    "coin_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walk_neg": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walk_mirror": [
+      "propext",
+      "Quot.sound"
+    ],
+    "commute_alternate": [],
+    "alternate_period_two": [],
+    "reconstruction": [],
+    "field_neg_involutive": [
+      "propext",
+      "Quot.sound"
+    ],
+    "walk_reconstruction": [
+      "propext",
+      "Quot.sound"
+    ],
+    "prefix_reflexive": [],
+    "prefix_symmetric": [],
+    "prefix_transitive": [],
+    "prefix_monotonic": [],
+    "irreversible_exclusion": [],
+    "prefix_refine": [
+      "propext",
+      "Quot.sound"
+    ],
+    "full_prefix_equality": [
+      "Quot.sound"
+    ],
+    "isolation_not_transitive": []
+  },
+  "previous_failure": {
+    "commit": "860b42feaf368f7a6f0c4bc135d96a08b4299308",
+    "reason": "walk_neg component elaboration failed; dependency audit rejected sorryAx; corrective proof changed only component goal exposition"
+  },
+  "qualification": "owner-reported complete named-theorem audit; exact proof blob verified on merged main; no production proof"
+}

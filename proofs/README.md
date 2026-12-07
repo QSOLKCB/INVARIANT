@@ -2,7 +2,7 @@
 
 Optional Lean 4 candidate model layer, pinned to leanprover/lean4:v4.33.1 (the same toolchain as OPT at inspection). Lean is not a dependency of the Python reference suite. No Mathlib, Lake project or package download is required after the pinned Lean installation.
 
-**Qualification: pending Lean execution.** The authoring environment had no lean/elan/lake and could not resolve github.com to obtain the compiler. The proof source has been authored and statically reviewed, not accepted by a kernel here. Do not describe any record as machine-checked until the exact source passes Lean and the dependency audit. The existing 24 Python tests passed on the merged base, and no Python reference or existing test has been modified.
+**Qualification: owner-reported complete Lean audit.** The owner ran the corrective PR head be39abba973dd2dea89d6148459b2e17c1aed0f5 with Lean 4.33.1 and reported all 28 theorem dependency lines and the completion marker without errors. The merged proof blob matches that corrective source. The [owner transcript record](../evidence/INV-GEN-005-owner.json) distinguishes this from the original authoring environment, where Lean was unavailable; the original local receipt remains unchanged. Exit status was not separately printed. The audit concerns these exact formal models, not concrete implementations.
 
 ## Theorem coverage and explicit gaps
 
