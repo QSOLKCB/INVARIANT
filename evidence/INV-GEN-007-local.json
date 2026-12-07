@@ -1,0 +1,30 @@
+{
+  "schema": "invariant.local-evidence.v1",
+  "scope": "isolated focused tests only",
+  "base_commit": "a9ab64ac2a4c9cf7eb4d94587f992e89cdf4ad25",
+  "base_tree": "37282785dd791dd97c16f4997573a399906c5f93",
+  "python": "3.13.5",
+  "command": "uv run --no-project python -m unittest discover -s tests -v",
+  "tests": 4,
+  "failures": 0,
+  "errors": 0,
+  "elapsed_seconds": 0.178,
+  "source_git_blobs": {
+    "scripts/check_convergence.py": "52620ee31311cbf079b4a7720bab46f33a65dcd7",
+    "tests/test_convergence.py": "ceb34e225d15e5ae086b198075222c08fdb1d65c"
+  },
+  "opt": {
+    "commit": "c01ba77281306046d737136095f7a7671c3d7340",
+    "tree": "c9816e14b8cdc76d125cfda7a97fe4c0de22e5bf",
+    "pr": 15,
+    "focused_tests": 4,
+    "mirror_cases": 340,
+    "prefix_cases": 8403,
+    "evidence_path": "examples/evidence/invariant-convergence-local.json"
+  },
+  "full_suites": "not run; local GitHub DNS unavailable",
+  "cross_checkout_cli": "not run",
+  "lean": "not run",
+  "catalog_gate": "not run",
+  "production": "not admitted"
+}

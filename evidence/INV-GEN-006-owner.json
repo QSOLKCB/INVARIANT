@@ -1,0 +1,35 @@
+{
+  "schema": "invariant.owner-evidence.v1",
+  "scope": "owner-supplied terminal transcript on merged main; not fresh authoring runtime execution",
+  "commit": "a9ab64ac2a4c9cf7eb4d94587f992e89cdf4ad25",
+  "tree": "37282785dd791dd97c16f4997573a399906c5f93",
+  "python": "3.13.14",
+  "uv": "0.13.9",
+  "lean": "4.33.1",
+  "lean_compiler": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "tests": 31,
+  "errors": 0,
+  "elapsed_seconds": 0.698,
+  "lean_theorems": 28,
+  "marker": "INVARIANT_FORMAL_AUDIT_COMPLETE theorems=28",
+  "source_blob_checks": 14,
+  "additional_hash_checks": 2,
+  "examples": {
+    "finite": {
+      "hypotheses": 30,
+      "checks": 101,
+      "holds": 12,
+      "refuted": 18,
+      "receipt_sha256": "7a7599ae2677f74cfea2f526baf5cd00f226e53c48a8e2698c5c95835d3ff9b9"
+    },
+    "matrices": {
+      "hypotheses": 12,
+      "checks": 48,
+      "holds": 9,
+      "refuted": 3,
+      "receipt_sha256": "fdb46703b0dcf2a6a51d2d42b6d2d11dc941382e66a6e8b3ed8f3827340336c3"
+    }
+  },
+  "replay": "both verified",
+  "integrity_marker": "ALL EVIDENCE INTEGRITY CHECKS PASSED"
+}

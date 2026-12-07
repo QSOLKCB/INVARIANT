@@ -36,6 +36,10 @@ The references are intentionally not a decoder. INV-002 reproduces the historica
 
 [THE HUNTER](docs/HUNTER.md) searches explicit finite-state tables and exact integer matrices for conservation, key relationships and operator symmetries. It retains counterexample witnesses and replayable SHA-256-bound receipts. Run the examples without Lean or external dependencies; a finite result never promotes itself to a catalog invariant.
 
+## INVARIANT → OPT
+
+[THE CONVERGENCE](docs/CONVERGENCE.md) maps the five invariant records to OPT, including two new bounded exact references. The offline [transfer manifest](transfer/CONVERGENCE.json) binds the reviewed source and target bytes; it does not grant production admission. The owner-reported complete Hunter regression and replay evidence is preserved separately.
+
 **Correctness outranks speed.** Discover, falsify, derive, verify, then optimize.
 
 Apache-2.0 for original repository work; source provenance and upstream licensing remain separate.
