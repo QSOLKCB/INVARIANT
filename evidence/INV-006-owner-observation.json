@@ -1,0 +1,93 @@
+{
+  "schema": "invariant.owner-observation.v1",
+  "experiment": "TRI-LYRA-006",
+  "date": "2026-12-09",
+  "classification": "owner_reported_terminal_transcription",
+  "independent_archive_verification": "not_run",
+  "source": {
+    "repository": "luka0x12/Lyra",
+    "commit": "aeb08df670382afca3ba6c706b22e745bd165a28",
+    "tree": "64209be8e43cf079ce1b0ca0007cf4bbdbc3505b",
+    "archive_sha256": "8e2e81817b2388d978691eb05fed07ab1ea2a7122724f8472b03d3518ca0324d",
+    "worker_sha256": "64b8ddfe96e6aa29126152fc95930e97a21a2f13a99b56e43393d945260b1112",
+    "scorer_sha256": "a2802bee11d729f70f1cc20a868dba38444a9b30c666cb5ffbd0e1cc5fdb4857",
+    "base_revision": "0f82e0954e2b71ee5a8757470b2c2d1a089e35c0",
+    "instruct_revision": "8ba2e2121d517fde3a654158fd7dacfacc77229f",
+    "base_weights_sha256": "23bd6b42f99118084cc0a088f95e3ede1a16d57ad1db734889127c149cd38a42",
+    "instruct_weights_sha256": "7088ab39c369699533fc5265a247b0d72677d1c78695f4c6ec89f47de5d965ba",
+    "tokenizer_sha256": "a85777880f3a666cca6419647ccc19b72a65b1941eadddf18657b385fc72a49f",
+    "config_sha256": "74691e24114216209226a817c3e410d5ea5d1b9bf0a7359344d53dde0f253675"
+  },
+  "receipt": {
+    "report_sha256": "16883ed0535926576d387caf606ff8abd9d0a8f017e8bf3c3aad6bdfd92568e5",
+    "manifest": "sha256:6865726e450cab647a46ef164206894acd6d4827c9436309389fae18d834abe6",
+    "evidence_integrity_reported": true,
+    "custody_integrity_reported": true,
+    "scope": "closed",
+    "scientific_capture_sha256": {
+      "base": "25fc39b4e7cb1bf373d0cfe3877bbbb1141a9d15a58931666bca8f33402f723a",
+      "Instruct": "9af893fbfa6c39901646f5046237f5dc9b81abda9d652a97f2dd28d257aff45e"
+    }
+  },
+  "environment": {
+    "gpu": "RTX 5060 Ti",
+    "dtype": "FP32 weights; BF16 autocast; pooled FP32",
+    "timing": "synchronized GPU endpoint computation, excludes tensor construction, transfer, loading, scoring, custody"
+  },
+  "lanes": [
+    {
+      "model": "base",
+      "depth": 11,
+      "items": 120,
+      "numeric_pool_matches": 120,
+      "final_reference_matches": 120,
+      "predictions_equal": 24,
+      "predictions_n": 24,
+      "max_prefix_abs_delta": 0,
+      "max_final_abs_delta": 0,
+      "prefix_blocks": 1320,
+      "final_blocks": 2880,
+      "prefix_norms": 0,
+      "final_norms": 120,
+      "prefix_median_ms": 4.670638,
+      "final_median_ms": 10.050318,
+      "prefix_p95_ms": 4.76391795,
+      "final_p95_ms": 10.1805725,
+      "development_correct": 20,
+      "holdout_correct": 13,
+      "final_raw_mean_correct": 14,
+      "holdout_n": 24,
+      "wrong_nonabstained": 10
+    },
+    {
+      "model": "Instruct",
+      "depth": 0,
+      "items": 120,
+      "numeric_pool_matches": 120,
+      "final_reference_matches": 120,
+      "predictions_equal": 24,
+      "predictions_n": 24,
+      "max_prefix_abs_delta": 0,
+      "max_final_abs_delta": 0,
+      "prefix_blocks": 0,
+      "final_blocks": 2880,
+      "prefix_norms": 0,
+      "final_norms": 120,
+      "prefix_median_ms": 0.108145,
+      "final_median_ms": 10.3868675,
+      "prefix_p95_ms": 0.131358,
+      "final_p95_ms": 10.6371975,
+      "development_correct": 19,
+      "holdout_correct": 10,
+      "final_raw_mean_correct": 11,
+      "holdout_n": 24,
+      "wrong_nonabstained": 7
+    }
+  ],
+  "limitations": [
+    "Numeric array equality, not bitwise equality (signed zero not distinguished).",
+    "Counts derive from scheduled depth and item count; actual prefix execution verified by source inspection, no GPU kernel trace.",
+    "Raw owner archive not present in repository; receipt identity is declared, not independently verified here.",
+    "Different endpoint semantics; timing comparison does not imply equality to final-depth decisions or system speedup."
+  ]
+}
