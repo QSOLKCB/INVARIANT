@@ -67,6 +67,10 @@ The [machine-readable catalog](CATALOG.json) is the authoritative record of indi
 
 The 75.31% sign-work reduction, 50% recurrence-output reduction and 49.21% logical-byte reduction are **work counts**, not transferable wall-time or physical I/O measurements. See the individual invariant records for neutral cases, counterexamples and the costs that remain.
 
+## Post-v1 research extensions
+
+[INV-006 — Endpoint prefix preservation](invariants/INV-006.md) (original experiment ID INV-LATENT-005) is indexed in [CATALOG.post-v1.json](CATALOG.post-v1.json). It preserves an independently selected intermediate observable while eliminating later stages under a pure deterministic chain contract. The finite reference is tested; the new Lean source and target donor replay remain unqualified. The founding catalogue, 28-theorem audit, historical evidence and convergence manifest retain their exact scope.
+
 ## Three verification lanes
 
 | Lane | Implementation | Purpose |

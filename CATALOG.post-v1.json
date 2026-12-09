@@ -1,0 +1,40 @@
+{
+  "schema": "invariant.catalog.post-v1.v1",
+  "founding_catalog": "CATALOG.json",
+  "records": [
+    {
+      "id": "INV-006",
+      "historical_ids": [
+        "INV-LATENT-005"
+      ],
+      "name": "Endpoint prefix preservation",
+      "classification": "dependency_bounded_observation_equivalence",
+      "status": "reference_tested",
+      "record": "invariants/INV-006.md",
+      "source": {
+        "repository": "luka0x12/Lyra",
+        "commit": "aeb08df670382afca3ba6c706b22e745bd165a28",
+        "experiment": "TRI-LYRA-006",
+        "archive_sha256": "8e2e81817b2388d978691eb05fed07ab1ea2a7122724f8472b03d3518ca0324d"
+      },
+      "evidence": {
+        "derivation": "pure_sequential_composition_induction",
+        "reference": "pass_focused_four_tests",
+        "donor": "owner_reported_bounded_numeric_and_prediction_parity",
+        "production": "not_run",
+        "performance": "owner_reported_endpoint_only",
+        "novelty": "not_established",
+        "formal": {
+          "source": "proofs/PrefixPreservation.lean",
+          "status": "not_run",
+          "scope": "pure_total_function_list_endpoint"
+        }
+      },
+      "transfer": {
+        "target": "OPT-INV-005",
+        "status": "review_candidate",
+        "production": "not_admitted"
+      }
+    }
+  ]
+}
