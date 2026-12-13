@@ -75,6 +75,8 @@ The 75.31% sign-work reduction, 50% recurrence-output reduction and 49.21% logic
 
 [INV-008 — The Semantic Test Identity Invariant](invariants/INV-008.md) preserves exact logical case identity under declared incidental fixture changes, while retaining outcome distinctions and rejecting ambiguous identities. [INV-009 — The Explicit Selection Invariant](invariants/INV-009.md) preserves a valid literal resource request regardless of unrelated discovery candidates. Both are bounded references with inspected or owner-reported FIREFOX-001 evidence; full repository qualification and production transfer remain separate.
 
+[INV-010 — The Evidence Stream Isolation Invariant](invariants/INV-010.md) specifies byte-level noninterference under diagnostic-only changes to explicitly tagged streams. Direct comparison of the QSOL-IMC PR #29 ledgers isolated 408 incidental prefix bytes; all 2,122 checksum records matched exactly. Six focused reference tests passed; production transfer and formal proof remain separate.
+
 ## Three verification lanes
 
 | Lane | Implementation | Purpose |

@@ -1,0 +1,84 @@
+{
+  "schema": "invariant.evidence-stream-observation.v1",
+  "date": "2026-12-13",
+  "donor": {
+    "repository": "QSOLKCB/QSOL-IMC",
+    "pull_request": 29,
+    "correction_commit": "f2db09ee0951afd3ec3c6a843ac8f8fed109877e",
+    "correction_tree": "0c72688b5f600fc6674157b3dd6d73d7e0a4b5ad",
+    "workflow_path": ".github/workflows/pages.yml",
+    "workflow_blob": "266b051897d561d3cd001e64e8da1f0405851007",
+    "merge_commit": "f6ae41523dd50c5e3ab69926a7687a56c54905ed",
+    "failed": {
+      "run": 49082210210,
+      "job": 150979598027,
+      "synthetic_merge": "1579ab18151488c07888a6aeab7fd800268ed7d7",
+      "tree": "dbe94912a8c358e662c9b3b0d94e86b4d8ad62c9",
+      "python": "3.14.4",
+      "artifact_id": 16662957169,
+      "disposition": "ledger mismatch; stage succeeded"
+    },
+    "passed": {
+      "run": 49082530379,
+      "job": 150980624686,
+      "synthetic_merge": "238804a1ade48febe509c6904d391bb7d17db861",
+      "tree": "0c72688b5f600fc6674157b3dd6d73d7e0a4b5ad",
+      "python": "3.14.4",
+      "tests": 48,
+      "files": 2122,
+      "internal_links": 39927,
+      "original_payloads_preserved": 337,
+      "disposition": "hosted log inspected; ledger match and full public-stage job passed"
+    }
+  },
+  "comparison": {
+    "status": "executed against three owner-uploaded files in isolated Python 3.13.5 environment",
+    "local_python": "3.13.14 (owner reported)",
+    "local_hash_seeds": [
+      1,
+      2
+    ],
+    "local_files": [
+      "ledger-1.sha256",
+      "ledger-2.sha256"
+    ],
+    "local_bytes_each": 272263,
+    "local_lines_each": 2148,
+    "local_sha256": "dacf00e1fec86a89b5f90768585a2f915fb99508c5aa01a0252d1076bb6971cd",
+    "zip_file": "public-stage-ledger-mismatch.zip",
+    "zip_sha256": "ee4c9d192e9fc7315549b2c74d0daf9ecd57b32ca23b1385472377e86bf1d1f1",
+    "zip_member": "pages-files.sha256",
+    "hosted_bytes": 271855,
+    "hosted_lines": 2122,
+    "hosted_sha256": "0cf817c1ee22d057f0a8556c448b3047bb37f53acd73ea0ccf16fc16d93e8010",
+    "prefix_bytes": 408,
+    "prefix_lines": 26,
+    "prefix_sha256": "b154148ee2039bb6039bd6d3a2ac4525beeb7eff51e25ceb491107fb41aee3ab",
+    "exact_suffix_equal": true,
+    "checksum_records_differing": 0,
+    "raw_artifacts": "not redistributed; original uploads retained by owner",
+    "cause": "ANSI-colored directory-listing prefix captured in redirected local subshell; observed bytes and owner transcript support attribution; shell hook implementation not inspected"
+  },
+  "reference": {
+    "status": "executed_isolated_directory",
+    "python": "3.13.5",
+    "command": "uv run --no-project python -m unittest discover -s tests -p 'test_inv010.py' -v",
+    "exit_status": 0,
+    "tests": 6,
+    "elapsed_seconds": 1.855,
+    "finite_sequences": 1555,
+    "diagnostic_insertions": 16,
+    "source_git_blobs": {
+      "invariants/inv010.py": "3e7f95e704cf26720b2db9430fe8902aafc00b5a",
+      "tests/test_inv010.py": "1a4b91c1df54938bd2378ed6c6f83232d42e81db"
+    },
+    "source_sha256": {
+      "invariants/inv010.py": "86cb62ff7f6caef25c37cf5187de63d7840c01f77b60af9187f15352bbaa266d",
+      "tests/test_inv010.py": "b4c7961d3fe87096c2f68d59d40f88fc3942ad74705c693af5189aece5553360"
+    },
+    "full_repository": "not_run",
+    "bun": "not_run",
+    "lean": "not_run",
+    "codex_integrity": "not_run"
+  }
+}
