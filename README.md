@@ -73,6 +73,8 @@ The 75.31% sign-work reduction, 50% recurrence-output reduction and 49.21% logic
 
 [INV-007 — The Review Freshness Invariant](invariants/INV-007.md) defines exact review/head commit identity as a necessary condition for exact-head review qualification. The observed QSOL-IMC PR #28 review targeted an older commit despite the correction already being present. Four focused reference tests passed; production enforcement, formal proof and novelty are not claimed.
 
+[INV-008 — The Semantic Test Identity Invariant](invariants/INV-008.md) preserves exact logical case identity under declared incidental fixture changes, while retaining outcome distinctions and rejecting ambiguous identities. [INV-009 — The Explicit Selection Invariant](invariants/INV-009.md) preserves a valid literal resource request regardless of unrelated discovery candidates. Both are bounded references with inspected or owner-reported FIREFOX-001 evidence; full repository qualification and production transfer remain separate.
+
 ## Three verification lanes
 
 | Lane | Implementation | Purpose |
