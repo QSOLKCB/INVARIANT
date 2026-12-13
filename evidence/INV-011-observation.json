@@ -1,0 +1,86 @@
+{
+  "id": "INV-011",
+  "status": "executed",
+  "scope": "exact rational reference and legacy regressions only",
+  "base": {
+    "commit": "1b426b5c737e833d31fb4790982fce75c360d34b",
+    "tree": "277409cb7de9ef3151964b6d2221ada8d5b66c01"
+  },
+  "tested_implementation": {
+    "commit": "88fbdbaa68d175efe5b75a8280887e47071e0bfc",
+    "tree": "a04289fd5c6f996b17e4a86ea0e6c56621fe8426"
+  },
+  "motivation": {
+    "repository": "QSOLKCB/AIPAP",
+    "commit": "916d72eb3058af3d5e29f114d99a2e3f31737432",
+    "tree": "58b4e4b10fb44baac761504666b805ae9ddabbde",
+    "path": "research/musical_invariants/README.md",
+    "blob": "a645a7abf31d5ec08eacf6f4eaa30aacf1f458f1"
+  },
+  "sha256": {
+    "invariants/inv011.py": "b791d7bbe0323183e31e52520a77505da439bb3eb969e94e1066c41a56d60a6f",
+    "tests/test_inv011.py": "5d2d3357d4d5a0b1d1d7e423eb40388fefed58dfa6a8f05f9fe4faf572ee9cd1"
+  },
+  "environment": {
+    "python": "3.13.14",
+    "uv": "0.13.9",
+    "bun": "1.4.5",
+    "lean": "4.33.1",
+    "platform": "Linux x86_64"
+  },
+  "focused": {
+    "passed": 5,
+    "transformed_triples": 7350,
+    "coincident_anchor_rejections": 49,
+    "ordered_list_pairs": 14400,
+    "composition_pairs": 81
+  },
+  "regression": {
+    "python_passed": 72,
+    "bun_passed": 6,
+    "frozen_files": 45,
+    "hunter_replays": 2,
+    "legacy_theorem_audits": 28,
+    "convergence_bindings": 23,
+    "cross_runtime_repetitions": 3,
+    "streams": {
+      "INV-001": {
+        "cases": 115,
+        "sha256": "97e012fa8f296b7a7d6671d9ffa88bac12796914b674a0d279bd65a62600e04f"
+      },
+      "INV-002": {
+        "cases": 1703,
+        "sha256": "c169235731044b5c95aaf73fad549a4e40b5842daedcb1345ff4ea4bc5b92314"
+      },
+      "INV-003": {
+        "cases": 13,
+        "sha256": "02d2e980d34eccc5f02b4f15fee7cde436b2407fbcf1a5d513684f3cfa50f9d6"
+      },
+      "INV-004-float": {
+        "cases": 15934,
+        "sha256": "391a9ab34cd09667c3db771fc64ce9bb5f068a228026ece70e9788d92633f3d6"
+      },
+      "INV-004-int": {
+        "cases": 792,
+        "sha256": "b6d689935afe8378c3cf7451f447f09a0d35c6732dd215448ad5b02ca49f7e62"
+      },
+      "INV-005": {
+        "cases": 8404,
+        "sha256": "52cfe69c2dc1ff5db2ad8a0a3322202dd71af6042b9d315e36d1d2e856ed9411"
+      }
+    }
+  },
+  "separate_release_replay": {
+    "commit": "226899b0745d7e052647ec87baf8501feeaefe56",
+    "tree": "948f5f1c257ec4fa45996b5a10ed5fca188c715f",
+    "opt": {
+      "commit": "130eb90c1889d89bab19df27b3afd68e5f06796c",
+      "tree": "c9816e14b8cdc76d125cfda7a97fe4c0de22e5bf"
+    },
+    "gates_passed": 12,
+    "local_payload_sha256": "97fff3feda12c6c05c0afe05443b90c9f462d7d11187ed51a18201d3146e709b",
+    "command": "uv run --offline --no-project --python 3.13 python -m scripts.qualify_codex --opt-root \"$HOME/OPT\" --receipt ../gen1-check.json --repeat 3"
+  },
+  "new_lean": "NOT RUN",
+  "owner_review": "pending"
+}
