@@ -71,6 +71,8 @@ The 75.31% sign-work reduction, 50% recurrence-output reduction and 49.21% logic
 
 [INV-006 — Endpoint prefix preservation](invariants/INV-006.md) (original experiment ID INV-LATENT-005) is indexed in [CATALOG.post-v1.json](CATALOG.post-v1.json). It preserves an independently selected intermediate observable while eliminating later stages under a pure deterministic chain contract. The finite reference is tested; the new Lean source and target donor replay remain unqualified. The founding catalogue, 28-theorem audit, historical evidence and convergence manifest retain their exact scope.
 
+[INV-007 — The Review Freshness Invariant](invariants/INV-007.md) defines exact review/head commit identity as a necessary condition for exact-head review qualification. The observed QSOL-IMC PR #28 review targeted an older commit despite the correction already being present. Four focused reference tests passed; production enforcement, formal proof and novelty are not claimed.
+
 ## Three verification lanes
 
 | Lane | Implementation | Purpose |

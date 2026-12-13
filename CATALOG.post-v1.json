@@ -35,6 +35,33 @@
         "status": "review_candidate",
         "production": "not_admitted"
       }
+    },
+    {
+      "id": "INV-007",
+      "name": "The Review Freshness Invariant",
+      "classification": "exact_revision_identity_condition",
+      "status": "reference_tested",
+      "record": "invariants/INV-007.md",
+      "source": {
+        "repository": "QSOLKCB/QSOL-IMC",
+        "commit": "055102b26ff85c3459939c4ed33e506f277c1777",
+        "reviewed_commit": "0ca019bd6ab2d16fff11c05a03357ca447da775e",
+        "pull_request": 28,
+        "review_id": 6295672046,
+        "workflow_run": 48747985186
+      },
+      "evidence": {
+        "derivation": "definitional_exact_identity_and_equality",
+        "reference": "pass_focused_four_tests",
+        "donor": "github_metadata_and_single_line_diff_inspected",
+        "production": "not_run",
+        "performance": "not_measured",
+        "novelty": "not_established",
+        "formal": {
+          "status": "not_run",
+          "scope": "prose_derivation_only"
+        }
+      }
     }
   ]
 }
