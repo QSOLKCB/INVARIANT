@@ -123,6 +123,35 @@
         "observation": "evidence/INV-008-009-observation.json",
         "receipt": "evidence/INV-009-LW-006.json"
       }
+    },
+    {
+      "id": "INV-010",
+      "name": "The Evidence Stream Isolation Invariant",
+      "classification": "conditional_byte_stream_noninterference",
+      "status": "reference_tested",
+      "record": "invariants/INV-010.md",
+      "source": {
+        "repository": "QSOLKCB/QSOL-IMC",
+        "commit": "f2db09ee0951afd3ec3c6a843ac8f8fed109877e",
+        "tree": "0c72688b5f600fc6674157b3dd6d73d7e0a4b5ad",
+        "path": ".github/workflows/pages.yml",
+        "blob": "266b051897d561d3cd001e64e8da1f0405851007",
+        "pull_request": 29,
+        "workflow_run": 49082530379
+      },
+      "evidence": {
+        "derivation": "projection_of_unchanged_ordered_evidence_subsequence",
+        "reference": "pass_focused_six_tests",
+        "donor": "direct_uploaded_ledger_byte_comparison_and_hosted_logs_inspected",
+        "production": "not_run",
+        "performance": "not_measured",
+        "novelty": "not_established",
+        "formal": {
+          "status": "not_run",
+          "scope": "prose_derivation_only"
+        },
+        "observation": "evidence/INV-010-observation.json"
+      }
     }
   ]
 }
