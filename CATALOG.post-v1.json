@@ -152,6 +152,33 @@
         },
         "observation": "evidence/INV-010-observation.json"
       }
+    },
+    {
+      "id": "INV-011",
+      "name": "Temporal Ratio Preservation",
+      "classification": "positive_affine_equivalence",
+      "status": "reference_tested",
+      "record": "invariants/INV-011.md",
+      "source": {
+        "repository": "QSOLKCB/AIPAP",
+        "commit": "916d72eb3058af3d5e29f114d99a2e3f31737432",
+        "tree": "58b4e4b10fb44baac761504666b805ae9ddabbde",
+        "path": "research/musical_invariants/README.md",
+        "blob": "a645a7abf31d5ec08eacf6f4eaa30aacf1f458f1"
+      },
+      "evidence": {
+        "derivation": "two_anchor_normalization_and_converse",
+        "reference": "pass_focused_five_tests",
+        "donor": "exploratory_audio_only",
+        "production": "not_run",
+        "performance": "not_measured",
+        "novelty": "established_relationship",
+        "formal": {
+          "status": "not_run",
+          "scope": "prose_derivation_only"
+        },
+        "observation": "evidence/INV-011-observation.json"
+      }
     }
   ]
 }
