@@ -83,6 +83,8 @@ The 75.31% sign-work reduction, 50% recurrence-output reduction and 49.21% logic
 
 [INV-013 — Input Representation Equivalence](invariants/INV-013.md) and [INV-014 — Coordinate Frame Representation Equivalence](invariants/INV-014.md) extend the post-v1 references with deterministic command-history congruence and exact rational rigid-frame transforms. The [Free-Vector research synthesis](docs/FLIGHT-REPRESENTATION.md) also records INV-012's later donor implementation. Thirteen focused Python tests passed; donor replay, Ascension production qualification and formal admission remain separate.
 
+[INV-015 — The Single-Hit Invariant](invariants/INV-015.md) bounds serial admission to one event per stable attack/target pair. Five focused Python tests cover 37,449 finite histories and negative cases. Motivated by ARCADE2's Brawler design and an inspected Resistance piercing guard; atomic damage settlement and production qualification remain separate.
+
 ## Three verification lanes
 
 | Lane | Implementation | Purpose |

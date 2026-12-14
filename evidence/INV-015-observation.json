@@ -1,0 +1,30 @@
+{
+  "schema": "invariant.focused-observation.v1",
+  "base_commit": "8b70d0c21397f2a2ec56e02277f0bf6eaa783824",
+  "base_tree": "fb7b06764a4f734e561d8ac7427f85281827170c",
+  "scope": "Isolated new INV-015 Python reference and tests; exact Git blob binding",
+  "runtime": "Python 3.13.5",
+  "command": "python -m unittest discover -s tests -v",
+  "result": "PASS",
+  "tests": 5,
+  "elapsed_seconds": 0.338,
+  "counts": {
+    "histories": 37449,
+    "alphabet_size": 8,
+    "max_history_length": 5
+  },
+  "source_git_blobs": {
+    "invariants/inv015.py": "96f0ed1d0454411a3795749ab713f30d3ac7e6e2",
+    "tests/test_inv015.py": "0c278155b1b2e871681055e2b2523b305a2bf2ee"
+  },
+  "limitations": {
+    "full_repository_suite": "not_run: isolated directory",
+    "bun": "not_run: unavailable",
+    "lean": "not_run: unavailable",
+    "codex": "not_run: no full checkout",
+    "donor_replay": "not_run",
+    "brawler": "design only",
+    "production": "not_admitted",
+    "performance": "not_measured"
+  }
+}
