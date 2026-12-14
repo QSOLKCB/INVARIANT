@@ -1,0 +1,46 @@
+{
+  "schema": "invariant.focused-observation.v1",
+  "base_commit": "47bec78c46485f98d6b247fa60fce4bb32fc8555",
+  "base_tree": "8b3043976ee4ba3ce55c866ee4526901e7019a53",
+  "scope": "Isolated copies of existing INV-012 and new INV-013/014 Python sources and tests",
+  "runtime": "Python 3.13.5",
+  "command": "UV_OFFLINE=1 uv run --no-project python -m unittest discover -s tests -v",
+  "result": "PASS",
+  "tests": 13,
+  "elapsed_seconds": 0.516,
+  "counts": {
+    "inv012": {
+      "tests": 5,
+      "triples": 729,
+      "admitted": 405,
+      "refused": 324
+    },
+    "inv013": {
+      "tests": 4,
+      "table_history_cases": 8192
+    },
+    "inv014": {
+      "tests": 4,
+      "frame_cases": 1944,
+      "commutation_cases": 27
+    }
+  },
+  "source_git_blobs": {
+    "invariants/inv012.py": "58cca06ecb51ecfd75b55f2888dfe515e57dd4de",
+    "tests/test_inv012.py": "7083db8ad29e1421ce6f05eb2079e607ed6149bc",
+    "invariants/inv013.py": "e81b7b179046c16f863d2265f7d19cc9d14bd23c",
+    "invariants/inv014.py": "2675b59bfd9fc72496f92acef0ff3275995a87c5",
+    "tests/test_inv013.py": "1c80491b3d9516022e4010b33ac4ec93cc009da2",
+    "tests/test_inv014.py": "84044009d4193c4e7460e0c6674d3612a1f362ad"
+  },
+  "limitations": {
+    "full_repository_suite": "not_run: GitHub DNS unavailable",
+    "bun": "not_run: unavailable",
+    "lean": "not_run: unavailable",
+    "codex": "not_run: no full checkout",
+    "donor_replay": "not_run",
+    "ascension": "design only",
+    "production": "not_admitted",
+    "private_pilot_data": "not included"
+  }
+}
