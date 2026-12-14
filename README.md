@@ -85,6 +85,8 @@ The 75.31% sign-work reduction, 50% recurrence-output reduction and 49.21% logic
 
 [INV-015 — The Single-Hit Invariant](invariants/INV-015.md) bounds serial admission to one event per stable attack/target pair. Five focused Python tests cover 37,449 finite histories and negative cases. Motivated by ARCADE2's Brawler design and an inspected Resistance piercing guard; atomic damage settlement and production qualification remain separate.
 
+[INV-016 — Moving and Rotating Frame Equivalence](invariants/INV-016.md) extends INV-014 with the angular-velocity term in instantaneous rigid-frame kinematics. [INV-017 — Carrier Fighter Complement Conservation](invariants/INV-017.md) preserves disjoint serial membership and counts through guarded launch, recovery, loss and reinforcement. Eight focused tests passed; see the [carrier research synthesis](docs/CARRIER-PRESERVATION.md). Production carrier docking, event settlement and formal qualification remain separate.
+
 ## Three verification lanes
 
 | Lane | Implementation | Purpose |

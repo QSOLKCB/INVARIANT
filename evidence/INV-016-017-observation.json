@@ -1,0 +1,51 @@
+{
+  "schema": "invariant.focused-observation.v1",
+  "base_commit": "3c61c5fbbfc5e29037fea07dd637b731950818f4",
+  "base_tree": "d437fc43fe8da3fa9a037df9df945ff46ef06a93",
+  "scope": "Isolated new reference and test files",
+  "runtime": "Python 3.13.5",
+  "uv": "0.10.0",
+  "command": "UV_OFFLINE=1 uv run --no-project python -m unittest discover -s tests -v",
+  "result": "PASS",
+  "tests": 8,
+  "elapsed_seconds": 0.505,
+  "counts": {
+    "inv016": {
+      "tests": 4,
+      "forward_inverse_cases": 1944,
+      "analytic_derivative_cases": 45
+    },
+    "inv017": {
+      "tests": 4,
+      "finite_histories": 4681
+    }
+  },
+  "negative_run": {
+    "tests": 8,
+    "errors": 3,
+    "elapsed_seconds": 0.236,
+    "source_git_blob": "feaa353714e952d6982b2aff798225e3974c4f39",
+    "reason": "Orthogonality validation computed R squared instead of R R^T, refusing valid nonidentity rotations",
+    "correction": "Multiply R by each row as a column; tests unchanged"
+  },
+  "source_git_blobs": {
+    "invariants/inv016.py": "ebbae6b2865841e791a5e92077b7cef8f9d4973b",
+    "invariants/inv017.py": "ba24a368eb28c299b21d3820c653797400959d08",
+    "tests/test_inv016.py": "406d64502ef4d79fac096091ac90d554bb63fd28",
+    "tests/test_inv017.py": "ba8ccf8abe4ad8c00746f6363cce10b2997a5bb8"
+  },
+  "donor": {
+    "commit": "3fc6ff468680845e0cd1e0dea6e7d0008b129877",
+    "blob": "eb8ea37275044310ba85fe7a6387498729fa3023",
+    "ascension_commit": "4249b8ae5c627b7a0238d8f633fb7876ca1102d3",
+    "ascension_blob": "2454a9ac474111cfac20d123192f16133548b4f6"
+  },
+  "limitations": {
+    "full_repository_suite": "not_run: GitHub DNS unavailable",
+    "bun": "not_run: unavailable",
+    "lean": "not_run: unavailable",
+    "codex": "not_run: no full checkout",
+    "donor_replay": "not_run",
+    "production": "not_admitted"
+  }
+}
