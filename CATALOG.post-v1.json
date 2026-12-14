@@ -299,6 +299,60 @@
         },
         "observation": "evidence/INV-015-observation.json"
       }
+    },
+    {
+      "id": "INV-016",
+      "name": "Moving and Rotating Frame Equivalence",
+      "classification": "instantaneous_rigid_frame_kinematic_equivalence",
+      "status": "reference_tested",
+      "record": "invariants/INV-016.md",
+      "source": {
+        "repository": "QSOLKCB/Free-Vector",
+        "commit": "3fc6ff468680845e0cd1e0dea6e7d0008b129877",
+        "path": "docs/ORBITAL-NETWORK.md",
+        "blob": "eb8ea37275044310ba85fe7a6387498729fa3023",
+        "motivation": "FV-006C Capital Fleet design discussion"
+      },
+      "evidence": {
+        "derivation": "product_rule_and_exact_inverse",
+        "reference": "pass_focused_four_tests",
+        "donor": "carrier_design_only",
+        "production": "not_run",
+        "performance": "not_measured",
+        "novelty": "established_relationship",
+        "formal": {
+          "status": "not_run",
+          "scope": "prose_derivation_only"
+        },
+        "observation": "evidence/INV-016-017-observation.json"
+      }
+    },
+    {
+      "id": "INV-017",
+      "name": "Carrier Fighter Complement Conservation",
+      "classification": "exact_disjoint_identity_partition_conservation",
+      "status": "reference_tested",
+      "record": "invariants/INV-017.md",
+      "source": {
+        "repository": "QSOLKCB/Free-Vector",
+        "commit": "3fc6ff468680845e0cd1e0dea6e7d0008b129877",
+        "path": "docs/ORBITAL-NETWORK.md",
+        "blob": "eb8ea37275044310ba85fe7a6387498729fa3023",
+        "motivation": "FV-006C Capital Fleet design discussion"
+      },
+      "evidence": {
+        "derivation": "partition_induction_and_cardinality",
+        "reference": "pass_focused_four_tests",
+        "donor": "carrier_design_only",
+        "production": "not_run",
+        "performance": "not_measured",
+        "novelty": "established_relationship",
+        "formal": {
+          "status": "not_run",
+          "scope": "prose_derivation_only"
+        },
+        "observation": "evidence/INV-016-017-observation.json"
+      }
     }
   ]
 }
