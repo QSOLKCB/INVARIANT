@@ -179,6 +179,32 @@
         },
         "observation": "evidence/INV-011-observation.json"
       }
+    },
+    {
+      "id": "INV-012",
+      "name": "The Commodity Transfer Invariant",
+      "classification": "exact_additive_conservation",
+      "status": "reference_tested",
+      "record": "invariants/INV-012.md",
+      "source": {
+        "repository": "QSOLKCB/Free-Vector",
+        "commit": "7ec5a5eedd639ead623382733ac6b34a839824f9",
+        "path": "ROADMAP.md",
+        "blob": "77fa61d8e51c7c5d5246dd3d7a6f86be2bc5f2ab"
+      },
+      "evidence": {
+        "derivation": "exact_additive_cancellation_and_transit_refinement",
+        "reference": "pass_focused_five_tests",
+        "donor": "roadmap_design_only",
+        "production": "not_run",
+        "performance": "not_measured",
+        "novelty": "established_relationship",
+        "formal": {
+          "status": "not_run",
+          "scope": "prose_derivation_only"
+        },
+        "observation": "evidence/INV-012-observation.json"
+      }
     }
   ]
 }

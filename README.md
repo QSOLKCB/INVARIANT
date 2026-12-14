@@ -79,6 +79,8 @@ The 75.31% sign-work reduction, 50% recurrence-output reduction and 49.21% logic
 
 [INV-011 — Temporal Ratio Preservation](invariants/INV-011.md) derives a complete signature for positive affine time changes of strictly increasing, already paired events. The exact rational reference and independent finite checks do not establish correspondence in recordings.
 
+[INV-012 — The Commodity Transfer Invariant](invariants/INV-012.md) preserves exact stock totals under closed transfers, including a disjoint in-transit account. Five focused reference tests passed; conservation alone does not establish correct quantity, unique settlement or production parity. Motivated by Free-Vector's proposed freight economy.
+
 ## Three verification lanes
 
 | Lane | Implementation | Purpose |
