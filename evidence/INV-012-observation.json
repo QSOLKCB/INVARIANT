@@ -1,0 +1,39 @@
+{
+  "schema": "invariant.observation.v1",
+  "id": "INV-012",
+  "date": "2026-12-14",
+  "environment": {
+    "python": "3.13.5",
+    "execution": "isolated directory containing only the two new Python files"
+  },
+  "commands": [
+    "UV_OFFLINE=1 uv run --no-project python -m unittest discover -s tests -p test_inv012.py -v"
+  ],
+  "result": {
+    "status": "pass",
+    "tests": 5,
+    "elapsed_seconds": 0.008,
+    "finite_triples": 729,
+    "admitted": 405,
+    "refused": 324
+  },
+  "tested_files": {
+    "invariants/inv012.py": {
+      "git_blob": "58cca06ecb51ecfd75b55f2888dfe515e57dd4de",
+      "sha256": "ebdb0358f8eb9810a0ed92314995a028179765266715006ea83a0694353c5471"
+    },
+    "tests/test_inv012.py": {
+      "git_blob": "7083db8ad29e1421ce6f05eb2079e607ed6149bc",
+      "sha256": "3af0e87b8ae30756d9df0521416ce107f971144d5c1cd5e116297ab6dedf26f2"
+    }
+  },
+  "not_run": [
+    "full repository suite",
+    "Bun",
+    "Lean",
+    "Codex integrity",
+    "production integration",
+    "performance"
+  ],
+  "limitations": "Git clone failed because container DNS could not resolve github.com. No Bun executable present. Focused files were tested locally and their Git blob identities checked against uploaded blobs."
+}
