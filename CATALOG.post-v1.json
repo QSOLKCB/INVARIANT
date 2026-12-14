@@ -203,7 +203,74 @@
           "status": "not_run",
           "scope": "prose_derivation_only"
         },
-        "observation": "evidence/INV-012-observation.json"
+        "observation": "evidence/INV-012-observation.json",
+        "follow_up": {
+          "record": "docs/FLIGHT-REPRESENTATION.md",
+          "observation": "evidence/INV-012-014-observation.json",
+          "donor_commit": "51e9333978a649acaa238aad6286a06a65cf643a",
+          "donor_blob": "ec844044d5af13761a0501589459b0dfe4c5619c",
+          "status": "donor_documentation_and_reported_results_inspected_not_replayed"
+        }
+      }
+    },
+    {
+      "id": "INV-013",
+      "historical_ids": [
+        "INV-CONTROL-001"
+      ],
+      "name": "Input Representation Equivalence",
+      "classification": "conditional_deterministic_history_congruence",
+      "status": "reference_tested",
+      "record": "invariants/INV-013.md",
+      "source": {
+        "repository": "QSOLKCB/Free-Vector",
+        "commit": "5a7e8a1dc2722511bd4f5090e2c51d3cc6348ce4",
+        "path": "docs/INPUT-EQUIVALENCE.md",
+        "blob": "8052f6b23e515ae7ba6279ca0cbcd0579b45a7b3",
+        "issue": 18
+      },
+      "evidence": {
+        "derivation": "deterministic_transition_induction",
+        "reference": "pass_focused_four_tests",
+        "donor": "receipt_inspected_not_replayed",
+        "production": "not_run",
+        "performance": "not_measured",
+        "novelty": "established_relationship",
+        "formal": {
+          "status": "not_run",
+          "scope": "prose_derivation_only"
+        },
+        "observation": "evidence/INV-012-014-observation.json"
+      }
+    },
+    {
+      "id": "INV-014",
+      "historical_ids": [
+        "INV-FRAME-001"
+      ],
+      "name": "Coordinate Frame Representation Equivalence",
+      "classification": "rigid_affine_representation_and_conditional_equivariance",
+      "status": "reference_tested",
+      "record": "invariants/INV-014.md",
+      "source": {
+        "repository": "QSOLKCB/Free-Vector",
+        "commit": "51e9333978a649acaa238aad6286a06a65cf643a",
+        "path": "docs/ALIEN-HORIZONS.md",
+        "blob": "2a3bee07de1fadf6ed4d00e5e6a7c0761d09e2a0",
+        "issue": 19
+      },
+      "evidence": {
+        "derivation": "orthogonal_affine_inverse_and_constant_velocity_commutation",
+        "reference": "pass_focused_four_tests",
+        "donor": "ascension_design_only",
+        "production": "not_run",
+        "performance": "not_measured",
+        "novelty": "established_relationship",
+        "formal": {
+          "status": "not_run",
+          "scope": "prose_derivation_only"
+        },
+        "observation": "evidence/INV-012-014-observation.json"
       }
     }
   ]

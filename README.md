@@ -81,6 +81,8 @@ The 75.31% sign-work reduction, 50% recurrence-output reduction and 49.21% logic
 
 [INV-012 — The Commodity Transfer Invariant](invariants/INV-012.md) preserves exact stock totals under closed transfers, including a disjoint in-transit account. Five focused reference tests passed; conservation alone does not establish correct quantity, unique settlement or production parity. Motivated by Free-Vector's proposed freight economy.
 
+[INV-013 — Input Representation Equivalence](invariants/INV-013.md) and [INV-014 — Coordinate Frame Representation Equivalence](invariants/INV-014.md) extend the post-v1 references with deterministic command-history congruence and exact rational rigid-frame transforms. The [Free-Vector research synthesis](docs/FLIGHT-REPRESENTATION.md) also records INV-012's later donor implementation. Thirteen focused Python tests passed; donor replay, Ascension production qualification and formal admission remain separate.
+
 ## Three verification lanes
 
 | Lane | Implementation | Purpose |
