@@ -272,6 +272,33 @@
         },
         "observation": "evidence/INV-012-014-observation.json"
       }
+    },
+    {
+      "id": "INV-015",
+      "name": "The Single-Hit Invariant",
+      "classification": "serial_at_most_once_event_admission",
+      "status": "reference_tested",
+      "record": "invariants/INV-015.md",
+      "source": {
+        "repository": "QSOLKCB/ARCADE2",
+        "commit": "73e5d8ba62fcf5a26a5364ec6d0000d6c77c32e1",
+        "path": "resistance/combat.js",
+        "blob": "3003620dac8ac6dabecc98062568d9a3d3aaa7ea",
+        "motivation": "A2-004 THE BRAWLER design"
+      },
+      "evidence": {
+        "derivation": "monotonic_set_admission_induction",
+        "reference": "pass_focused_five_tests",
+        "donor": "piercing_guard_and_test_source_inspected_not_replayed",
+        "production": "not_run",
+        "performance": "not_measured",
+        "novelty": "established_relationship",
+        "formal": {
+          "status": "not_run",
+          "scope": "prose_derivation_only"
+        },
+        "observation": "evidence/INV-015-observation.json"
+      }
     }
   ]
 }
